@@ -16,8 +16,8 @@ followups:
     url: "https://boardgamegeek.com/boardgame/251661/oathsworn-into-the-deepwood"
     failure: blocked
     fallback: "Used publisher page, review evidence, and BGG-facing statistics mirror."
-    retry_needs: alternate_source
-    notes: "Direct BGG page and XML endpoint were inaccessible during this run; retry BGG files/forums or a publisher rulebook download. Retried 2026-09-04 (librarian): still HTTP 403, and a real headless Chromium session (Playwright) was also held at the Cloudflare 'Performing security verification' interstitial. The block is systemic to boardgamegeek.com from this environment. alternate_source remains correct; the publisher rulebook download is the more promising of the two named leads."
+    retry_needs: manual_review
+    notes: "Direct BGG page and XML endpoint were inaccessible during this run; retry BGG files/forums or a publisher rulebook download. Retried 2026-09-04 (librarian): still HTTP 403, and a real headless Chromium session (Playwright) was also held at the Cloudflare 'Performing security verification' interstitial. The block is systemic to boardgamegeek.com from this environment. Retried 2026-12-02 (librarian): the publisher rulebook download lead was followed to resolution (see sources.okf.md src-007) and is no longer a reason to keep this followup open; the one remaining gap is BGG's live rating/rank/weight, which needs an authenticated/interactive BGG session, so retry_needs is downgraded to manual_review."
 sources:
   - id: "src-001"
     title: "Oathsworn: Into the Deepwood — BoardGameGeek"
@@ -124,4 +124,9 @@ The campaign introduced its rules and bookkeeping in guided layers, while making
 
 ## Open questions
 
-Recover the official rulebook, verify all BGG metadata directly, and replace secondary rule summaries with page/section citations.
+Recover the official Encounter Rule Book (combat detail; a sibling file to the now-retrieved Story Rule Book on the publisher's Resources page), verify all BGG metadata directly, and replace any remaining secondary rule summaries with page/section citations.
+
+## 2026-12-02 (librarian)
+
+- Resolved the official-rulebook followup: shadowborne-games.com/pages/resources links the official Story Rule Book (Google Drive); downloaded via curl and text-extracted with pypdf (20 pages). Registered as src-007 across `sources.okf.md`, `rules/overview.okf.md`, `rules/setup.okf.md`, and `rules/edge-cases-faq.okf.md`, each gaining high-confidence sourced claims including the Free Company's fixed four-character size, character/story setup steps, Round-of-Combat resolution, and three official in-book FAQ answers.
+- The sibling Encounter Rule Book (combat-phase detail) is linked from the same publisher page but not yet retrieved; that is the main remaining gap, not BGG, which only supplies ratings metadata here.

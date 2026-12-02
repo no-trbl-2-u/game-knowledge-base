@@ -17,19 +17,7 @@ followups:
     failure: blocked
     fallback: "BGG page URL plus search snippets and a secondary review page quoting BGG Geek Rating 8.57922."
     retry_needs: manual_review
-    notes: "HTTP 401 from XML API during 2026-07-10 scout. Retried 2026-09-04 (librarian): XML API still HTTP 401 and boardgamegeek.com HTML still HTTP 403. A real headless Chromium session (Playwright) was also served the Cloudflare 'Performing security verification' interstitial and never cleared it, so browser_fetch is demonstrably exhausted for this domain from this environment; manual_review is correct. A future pass needs an authenticated BGG session or a BGG-derived mirror document."
-  - source_id: "src-002"
-    url: "https://www.fantasyflightgames.com/en/products/arkham-horror-the-card-game/"
-    failure: blocked
-    fallback: "Official Learn to Play PDF URL from search result; product page retained as official source target."
-    retry_needs: manual_review
-    notes: "HTTP 403 from direct product-page fetch during 2026-07-10 scout. Retried 2026-09-04 (librarian): fantasyflightgames.com now sits behind a Cloudflare JS challenge — one probe returned a 216KB body but every repeat returned the 5.9KB 'Just a moment...' interstitial, and a real headless Chromium session (Playwright) was also held at 'Performing security verification' without clearing. browser_fetch is therefore exhausted for this domain from this environment; downgraded to manual_review."
-  - source_id: "src-009"
-    url: "https://images-cdn.fantasyflightgames.com/filer_public/2f/b8/2fb895a5-07cb-4784-8a18-b92b3c91e6c9/ahc_rules_reference_v19-compressed.pdf"
-    failure: blocked
-    fallback: "Official Learn to Play PDF plus ArkhamDB Rules Reference mirror for edge-case leads."
-    retry_needs: alternate_source
-    notes: "HTTP 403 from direct Rules Reference PDF URL attempted during 2026-07-10 scout. Retried 2026-09-04 (librarian): still HTTP 403 (application/xml error body) from images-cdn.fantasyflightgames.com. Additionally checked the Wayback availability API for this exact asset URL: it returned an empty `archived_snapshots` object, so no archive capture of this PDF exists to fall back on. alternate_source remains correct; the ArkhamDB Rules Reference mirror is the retrievable document a future pass should target."
+    notes: "HTTP 401 from XML API during 2026-07-10 scout. Retried 2026-09-04 (librarian): XML API still HTTP 401 and boardgamegeek.com HTML still HTTP 403. A real headless Chromium session (Playwright) was also served the Cloudflare 'Performing security verification' interstitial and never cleared it, so browser_fetch is demonstrably exhausted for this domain from this environment; manual_review is correct. A future pass needs an authenticated BGG session or a BGG-derived mirror document. Retried 2026-12-02 (librarian): the HTML page still returns HTTP 403; no change."
 sources:
   - id: "src-001"
     title: "BoardGameGeek — Arkham Horror: The Card Game"
@@ -159,3 +147,9 @@ The first-box path gave stronger deck examples, clearer upgrade routes, and bett
 
 - Recheck BGG current average/rank/weight/mechanisms when direct BGG access is available.
 - Retrieve the official Rules Reference PDF through a browser or alternate official URL.
+
+## 2026-12-02 (librarian)
+
+- FFG product page (src-002) is reachable again; its followup is resolved and dropped (see sources.okf.md).
+- The official Rules Reference PDF (src-009) is still blocked (now HTTP 503, not 403), but its alternate_source followup is resolved via the ArkhamDB mirror (src-004), which supplied new sourced claims in `rules/actions.okf.md` (per-turn action limit, action forfeiture) and `rules/edge-cases-faq.okf.md` (chaos-token modifier application, automatic-success/failure card commitment, Mythos-before-Investigation phase order). `rules/edge-cases-faq.okf.md` is flipped to `verified`.
+- BGG (src-001) remains HTTP 403; still needs an authenticated session or mirror.

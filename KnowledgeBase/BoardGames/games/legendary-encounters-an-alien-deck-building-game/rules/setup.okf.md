@@ -26,8 +26,15 @@ sources:
     provenance: secondary
     retrieved_at: "2026-07-09"
     notes: "BGG-derived product/component summary."
+  - id: "src-006"
+    title: "RulesPal — Legendary Encounters: An Alien Deck Building Game rulebook"
+    url: "https://rulespal.com/legendary-encounters-an-alien-deck-building-game/rulebook"
+    kind: other
+    provenance: secondary
+    retrieved_at: "2026-12-02"
+    notes: "Full base-game rulebook transcription, retrieved as the alternate_source target for the scout-report's official-rulebook followup."
 confidence: medium
-status: draft
+status: verified
 ---
 
 ## Summary
@@ -48,14 +55,26 @@ Setup is scenario-driven. The available secondary walkthrough says the group cho
   Source: src-005
   Evidence: "600 total Original Art Card Set"; "Full Color Game Board (mat)"; "Full Color Rule Book".
   Confidence: medium
+- Claim: Each player's starting deck is 12 personal Specialist/Grunt cards plus a 13th Role card, shuffled and opened with a six-card hand.
+  Source: src-006
+  Evidence: "Give each player their own personal 12-card deck made up of these cards"; each player then shuffles their 13-card deck and draws six.
+  Confidence: high
+- Claim: The Hive deck is assembled from the three objectives' matching mini-decks (plus one Drone per player added to each), stacked with Objective 3's mini-deck at the bottom and Objective 1's on top, unseen.
+  Source: src-006
+  Evidence: "Don't look at the Drone cards you shuffle in – it keeps things more suspenseful!"
+  Confidence: high
+- Claim: The Barracks is built from four Character decks (56 cards), shuffled face down, with the top five placed face up into the HQ.
+  Source: src-006
+  Evidence: Setup instructs picking four Characters (56 cards total), shuffling them face down, then placing the top five into the HQ face up.
+  Confidence: high
 
 ## Rules / Mechanics
 
 - Sort scenario material before play; setup burden is part of the system.
-- Build a hive deck/stack from scenario-specific cards.
-- Prepare the barracks/open recruitment row for player deck growth.
-- Prepare player starting decks and avatar/role elements; exact card counts require official rulebook verification.
+- Build a hive deck/stack from scenario-specific cards, with per-objective mini-decks ordered bottom-to-top from Objective 3 to Objective 1.
+- Prepare the barracks/open recruitment row (Character deck plus HQ) for player deck growth.
+- Prepare player starting decks (12 personal cards plus a 13th Role card) and open with a six-card hand.
 
 ## Open questions
 
-- Exact starting-deck composition and solo scaling require rulebook extraction.
+- Solo-mode scaling adjustments are not yet extracted from src-006 and remain open.

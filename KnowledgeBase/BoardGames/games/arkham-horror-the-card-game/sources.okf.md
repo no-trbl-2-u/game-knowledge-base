@@ -24,8 +24,8 @@ sources:
     url: "https://www.fantasyflightgames.com/en/products/arkham-horror-the-card-game/"
     kind: publisher_page
     provenance: official
-    retrieved_at: "2026-07-10"
-    notes: "Publisher page located by search; direct page fetch blocked with HTTP 403, but search result listed official downloads."
+    retrieved_at: "2026-12-02"
+    notes: "Blocked with HTTP 403/Cloudflare JS challenge at scout time (2026-07-10) and again 2026-09-04. Retried 2026-12-02 (librarian): loaded successfully, listing the current product line (Core Game, Power of the Dreamlands, five investigator decks, Children of Blood, Traces to Nowhere, The Drowned City, Film Fatale). Followup resolved."
   - id: "src-003"
     title: "Arkham Horror: The Card Game — Learn to Play PDF"
     url: "https://images-cdn.fantasyflightgames.com/filer_public/dd/78/dd7818fe-0c9a-4a6c-b685-e32ab55b1702/ahc60_learn_to_play_web.pdf"
@@ -38,8 +38,8 @@ sources:
     url: "https://arkhamdb.com/rules"
     kind: other
     provenance: secondary
-    retrieved_at: "2026-07-10"
-    notes: "Community rules reference mirror stating it replicates Core Set Rules Reference and includes official FAQ updates; used only for edge-case leads."
+    retrieved_at: "2026-12-02"
+    notes: "Community rules reference mirror stating it replicates Core Set Rules Reference and includes official FAQ updates. Retried 2026-12-02 (librarian) per the scout-report's alternate_source followup for the blocked official Rules Reference PDF: the mirror loaded and now also supports action-economy, chaos-token, and phase-order claims in rules/actions.okf.md and rules/edge-cases-faq.okf.md, not just edge-case leads."
   - id: "src-005"
     title: "Board Game Quest — Arkham Horror: The Card Game – Chapter Two Review"
     url: "https://www.boardgamequest.com/arkham-horror-the-card-game-chapter-two-review/"

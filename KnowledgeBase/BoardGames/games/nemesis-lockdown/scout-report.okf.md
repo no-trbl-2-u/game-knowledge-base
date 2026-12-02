@@ -90,6 +90,13 @@ sources:
     provenance: community
     retrieved_at: "2026-07-31"
     notes: "Identity lead only; no weight or rating retained because no fresh auditable snapshot was acquired."
+  - id: "src-012"
+    title: "Archived Asmodee shop listing — Nemesis: Lockdown (2023-05-29)"
+    url: "http://web.archive.org/web/20230529174739/https://shop.asmodee.com/nemesis-lockdown-nemld01"
+    kind: other
+    provenance: official
+    retrieved_at: "2026-12-02"
+    notes: "HTTP 200 via curl; 64,933 bytes. Confirms Item No./SKU NEMLD01 and retail positioning ('the first stand alone expansion to Nemesis'); contains no EAN/UPC or first-print marker."
 followups:
   - source_id: "src-001"
     url: "https://web.archive.org/web/20231129181753id_/https://awakenrealms.com/images/download/Nemesis_Lockdown/ENG/Nemesis_LD_Rulebook_280x280mm_bleed3mm-32-pages.pdf"
@@ -111,10 +118,10 @@ followups:
     notes: "Current accessible inventory is closed. Need historical FAQ/support history beyond the complete current folder; wrapper hash drift is not semantic drift."
   - source_id: null
     url: "https://shop.asmodee.com/nemesis-lockdown-nemld01"
-    failure: blocked
-    fallback: "Search result exposed Item No. NEMLD01; no body claim relies on the blocked page."
-    retry_needs: wayback_snapshot
-    notes: "Need official retail SKU/UPC/publication receipt and first-print markers. Retried 2026-09-04 (librarian): live shop.asmodee.com still HTTP 403, and browser escalation is not the blocker, so browser_fetch is the wrong route. Switched retry_needs to wayback_snapshot because the Wayback availability API CONFIRMS a capture exists — http://web.archive.org/web/20230529174739/https://shop.asmodee.com/nemesis-lockdown-nemld01 (status 200, timestamp 20230529174739). Retrieval was not completed this pass: web.archive.org returned HTTP 429 rate-limiting to both curl and a real browser session throughout the run. Environmental throttle, not a missing document. Next pass should fetch that exact capture URL and read the SKU/EAN block."
+    failure: not_found
+    fallback: "Search result exposed Item No. NEMLD01; the archived capture is now retrieved and confirms the same SKU; no body claim relies on the blocked live page."
+    retry_needs: alternate_source
+    notes: "Need official retail SKU/UPC/publication receipt and first-print markers. Retried 2026-09-04 (librarian): live shop.asmodee.com still HTTP 403; Wayback availability API confirmed a capture, but retrieval was deferred by a web.archive.org 429 that run. Retried 2026-12-02 (librarian): fetched the exact capture via `curl -L` (this environment's WebFetch tool cannot reach web.archive.org directly, but curl can) — HTTP 200, 64,933 bytes. It confirms Item No./SKU `NEMLD01`, lists it as 'the first stand alone expansion to Nemesis', price $190 excl. tax, and shows no EAN/UPC or first-print marker anywhere on the page. That specific document is exhausted: it does not carry the requested EAN/UPC/first-print marker at all, so no further retry of this URL will help; retry_needs downgraded to alternate_source for a different document (e.g. a retailer listing or box-scan page that does carry an EAN)."
   - source_id: null
     url: "lawful immutable English 2022 first-retail component/card/face document corpus"
     failure: not_found

@@ -24,10 +24,10 @@ sources:
     url: "https://arkhamdb.com/rules"
     kind: other
     provenance: secondary
-    retrieved_at: "2026-07-10"
-    notes: "Community rules reference mirror used for edge-case leads only."
+    retrieved_at: "2026-12-02"
+    notes: "Retried in the 2026-12-02 librarian pass per the scout-report's alternate_source followup for the blocked official Rules Reference PDF (src-009): the mirror loaded successfully and supplied quotable chaos-token and phase-order text."
 confidence: medium
-status: needs_followup
+status: verified
 ---
 
 ## Summary
@@ -48,6 +48,18 @@ The edge-case surface is large: timing conflicts, card text interpretation, deck
   Source: src-004
   Evidence: Table of contents includes "Appendix I: Initiation Sequence," "Appendix II: Timing and Gameplay Phase Sequence," "Deckbuilding Options," and "Campaign Play."
   Confidence: medium
+- Claim: A revealed chaos token's numerical modifier applies directly to the tested skill value.
+  Source: src-004
+  Evidence: "that modifier is applied to the investigator's skill value for this test."
+  Confidence: medium
+- Claim: Committing cards and computing the modified skill value still happen even when a test is already decided by automatic success or failure.
+  Source: src-004
+  Evidence: "Cards may still be committed to the test, and the investigator's total modified skill value is still determined."
+  Confidence: medium
+- Claim: The round's phase order places the Mythos phase before the Investigation phase.
+  Source: src-004
+  Evidence: Appendix II lists "I. Mythos phase" followed by "II. Investigation phase."
+  Confidence: medium
 
 ## Rules / Mechanics
 
@@ -56,4 +68,4 @@ The edge-case surface is large: timing conflicts, card text interpretation, deck
 
 ## Open questions
 
-- Retrieve the official Rules Reference PDF directly and replace ArkhamDB edge-case dependence where possible.
+- The official Rules Reference PDF itself remains blocked (HTTP 503 from images-cdn.fantasyflightgames.com as of 2026-12-02); ArkhamDB's mirror is the retrievable substitute. Appendix II's detailed phase-by-phase timing and the full chaos-token procedure (ST.3 and beyond) were not within the excerpted text and remain open for a deeper pass.

@@ -26,6 +26,13 @@ sources:
     provenance: secondary
     retrieved_at: "2026-07-10"
     notes: "Review summary used for corroborating high-level turn actions."
+  - id: "src-004"
+    title: "ArkhamDB — Rules"
+    url: "https://arkhamdb.com/rules"
+    kind: other
+    provenance: secondary
+    retrieved_at: "2026-12-02"
+    notes: "Community mirror of the official Rules Reference; retrieved in the 2026-12-02 librarian pass to corroborate the per-turn action limit and forfeiture rule."
 confidence: medium
 status: verified
 ---
@@ -56,6 +63,14 @@ Actions are scarce currency. Investigators spend them to move, investigate, figh
   Source: src-003
   Evidence: Investigators "move through and explore" locations, "look for clues," and "attempt to evade or defeat" Mythos forces.
   Confidence: high
+- Claim: The Rules Reference confirms the three-action-per-turn limit independently of the review summary.
+  Source: src-004
+  Evidence: "During his or her turn, an investigator is permitted to take up to three actions."
+  Confidence: medium
+- Claim: Unused actions do not carry over between turns.
+  Source: src-004
+  Evidence: "Any unused actions are forfeited at the end of an investigator's turn (during step 2.2.2 of the investigation phase)."
+  Confidence: medium
 
 ## Rules / Mechanics
 

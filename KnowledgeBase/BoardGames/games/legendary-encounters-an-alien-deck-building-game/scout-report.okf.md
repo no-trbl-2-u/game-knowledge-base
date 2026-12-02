@@ -18,12 +18,6 @@ followups:
     fallback: "BGG files listing plus secondary rules walkthrough/review sources were used for high-level summaries."
     retry_needs: manual_review
     notes: "Official rulebook listing was found, but direct file/PDF extraction was not completed during this cron run. Retried 2026-09-04 (librarian): the BGG filepage returned HTTP 403, and a real headless Chromium session (Playwright) against boardgamegeek.com was held at the Cloudflare 'Performing security verification' interstitial without clearing. BGG file downloads additionally require a logged-in account, so browser_fetch alone cannot satisfy this entry; downgraded to manual_review. A future pass needs an authenticated BGG session."
-  - source_id: null
-    url: "https://upperdeck.com/"
-    failure: not_found
-    fallback: "BGG official file listing and secondary summaries."
-    retry_needs: alternate_source
-    notes: "Search did not surface a stable publisher-hosted base-game rulebook PDF."
 sources:
   - id: "src-001"
     title: "BoardGameGeek — Legendary Encounters: An Alien Deck Building Game"
@@ -117,3 +111,9 @@ Study one high-scoring cooperative deckbuilding game not already present in the 
 ## Open questions
 
 - Direct official rulebook and FAQ extraction remain the main knowledge gap.
+
+## 2026-12-02 (librarian)
+
+- Resolved the `upperdeck.com not_found` followup: a December 2026 search found no live publisher-hosted PDF, but surfaced RulesPal's full base-game rulebook transcription (src-006 in sources.okf.md), now used to upgrade `rules/setup.okf.md` and `rules/edge-cases-faq.okf.md` with high-confidence sourced claims.
+- The transcription also surfaced a contradiction with an existing low-confidence community FAQ claim about final-enemy reshuffle handling; flagged in `rules/edge-cases-faq.okf.md` rather than silently resolved, so that doc stays `needs_followup`.
+- The BGG filepage followup (src-002) is untouched: it is `manual_review` (requires an authenticated BGG session), not something an automated retry can progress.

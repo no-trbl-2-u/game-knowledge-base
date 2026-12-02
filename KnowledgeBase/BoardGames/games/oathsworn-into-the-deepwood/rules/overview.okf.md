@@ -26,13 +26,20 @@ sources:
     provenance: secondary
     retrieved_at: "2026-07-15"
     notes: "High-level rules summary."
-confidence: medium
+  - id: "src-007"
+    title: "Oathsworn: Into the Deepwood — Story Rule Book"
+    url: "https://drive.google.com/file/d/1eUmHux5TOpkzpGDTyn1epZWFoK2jM-8m/view?usp=sharing"
+    kind: rulebook_pdf
+    provenance: official
+    retrieved_at: "2026-12-02"
+    notes: "Official publisher-linked Story Rule Book, retrieved and text-extracted in the 2026-12-02 librarian pass."
+confidence: high
 status: verified
 ---
 
 ## Summary
 
-The game is structured as a persistent campaign: narrative scenes and choices frame tactical encounters, while a recurring party of mercenaries develops across chapters.
+The game is structured as a persistent campaign: each chapter has a Story part (narrative, 30-60 minutes) and an Encounter part (miniature combat), played by a fixed four-character Free Company that develops across chapters.
 
 ## Source-backed facts
 
@@ -40,7 +47,15 @@ The game is structured as a persistent campaign: narrative scenes and choices fr
   Source: src-002, src-004
   Evidence: The publisher frames the product as a dark-fantasy campaign; Meeple Mountain describes narrative scale and miniature combat as central to the experience.
   Confidence: medium
+- Claim: Oathsworn: Into the Deepwood is a cooperative game for 1-4 players, and each campaign chapter is split into a Story part and an Encounter part.
+  Source: src-007
+  Evidence: "Oathsworn: Into the Deepwood is a cooperative game of epic dark fantasy for 1-4 players"; "An Oathsworn campaign is divided into chapters, with each chapter made up of two parts" — the Story and the Encounter.
+  Confidence: high
+- Claim: A Free Company is always exactly four Oathsworn characters, regardless of player count, with each one played as either a full character or a simpler companion version.
+  Source: src-007
+  Evidence: "A Free Company is always made up of four Oathsworn characters regardless of the number of players there are."
+  Confidence: high
 
 ## Open questions
 
-Exact phase names and campaign bookkeeping await official rulebook verification.
+Exact Encounter-phase rules (combat, enemy activation) remain in the separate, unretrieved Encounter Rule Book.

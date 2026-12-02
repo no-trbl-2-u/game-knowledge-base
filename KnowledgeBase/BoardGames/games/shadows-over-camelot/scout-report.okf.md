@@ -41,19 +41,26 @@ sources:
     provenance: official
     retrieved_at: "2026-07-31"
     notes: "HTTP 403; www host also 403; exact CDX query empty."
+  - id: "src-005"
+    title: "Archived Days of Wonder Shadows over Camelot Rules and FAQ page (2015-04-03)"
+    url: "http://web.archive.org/web/20150403062225/http://www.daysofwonder.com/shadowsovercamelot/en/content/faq/"
+    kind: publisher_page
+    provenance: official
+    retrieved_at: "2026-12-02"
+    notes: "HTTP 200 via curl (this environment's WebFetch tool cannot reach web.archive.org directly, but curl -L can); 22,113 bytes. Lists per-language rulebook/FAQ file sizes (English Rules book 6.3 MB, Quests book 2.2 MB, FAQ 400 KB) and links the original (non-2012) English rules PDF, which itself has no archive capture."
 followups:
   - source_id: "src-004"
     url: "https://ncdn0.daysofwonder.com/shadowsovercamelot/en/img/sc_rules_en.pdf"
     failure: blocked
     fallback: "2005 Book of Quests and FAQ 1.0 govern acquired release law; 2015 rulebook is labeled comparison only."
-    retry_needs: wayback_snapshot
-    notes: "Direct CDN and www requests returned 403; exact Wayback CDX URL query returned []. Need immutable original Rules booklet bytes and any release player aid/card reference. Retried 2026-09-04 (librarian): CDN still HTTP 403, and the Wayback availability API returned an empty `archived_snapshots` object for this exact asset URL, independently confirming the earlier empty CDX result. No archive capture of this PDF exists, so retry_needs `wayback_snapshot` is not satisfiable for this URL; a future pass must find an alternate immutable copy of the 2005 Rules booklet instead."
+    retry_needs: alternate_source
+    notes: "Direct CDN and www requests returned 403; exact Wayback CDX URL query returned []. Need immutable original Rules booklet bytes and any release player aid/card reference. Retried 2026-09-04 (librarian): CDN still HTTP 403, and the Wayback availability API returned an empty `archived_snapshots` object for this exact asset URL, independently confirming the earlier empty CDX result. No archive capture of this PDF exists, so retry_needs `wayback_snapshot` is not satisfiable for this URL; a future pass must find an alternate immutable copy of the 2005 Rules booklet instead. Retried 2026-12-02 (librarian): re-ran the CDX query for this exact URL (and for the sibling `cdn1.daysofwonder.com` host named in the 2015 archived FAQ page) — both empty. Also tried the archived FAQ page's own link to that PDF directly: HTTP 404 through the Wayback replay. No archive capture exists under any checked host; alternate_source (a non-Wayback immutable copy) remains the only live lead."
   - source_id: null
     url: "https://www.daysofwonder.com/shadowsovercamelot/en/content/faq"
-    failure: blocked
-    fallback: "Official FAQ 1.0 PDF acquired directly from Asmodee CDN."
-    retry_needs: wayback_snapshot
-    notes: "Direct/browser Access Denied; text-proxy retrieval aid reports current 404. Need complete historical official web FAQ/support inventory and explicit version bridge. Retried 2026-09-04 (librarian): live URL still HTTP 403, but the Wayback availability API CONFIRMS a usable capture exists — http://web.archive.org/web/20150403062225/http://www.daysofwonder.com/shadowsovercamelot/en/content/faq/ (status 200, timestamp 20150403062225). Retrieval of that capture was not completed this pass: web.archive.org returned HTTP 429 rate-limiting to both curl and a real browser session throughout the run. This is an environmental throttle, not a missing document. Next pass should fetch that exact capture URL directly; retry_needs `wayback_snapshot` is correct and now has a concrete target."
+    failure: other
+    fallback: "Official FAQ 1.0 PDF acquired directly from Asmodee CDN; the archived page is now also retrieved."
+    retry_needs: alternate_source
+    notes: "Direct/browser Access Denied; text-proxy retrieval aid reports current 404. Retried 2026-09-04 (librarian): still blocked live, but the Wayback availability API confirmed a capture at http://web.archive.org/web/20150403062225/http://www.daysofwonder.com/shadowsovercamelot/en/content/faq/; retrieval was deferred by a web.archive.org 429 that run. Retried 2026-12-02 (librarian): this environment's WebFetch tool itself errors on web.archive.org ('unable to fetch'), but `curl -L` from this environment reaches it fine (HTTP 200, 22,113 bytes) — the earlier 429 was transient, not a tool-level block. The 2015-04-03 capture confirms the historical page listed per-language rulebook/FAQ files: English Rules book 6.3 MB, Quests book 2.2 MB, FAQ 400 KB (plus French/German/Italian/Korean variants and Merlin's Company materials). It links `cdn1.daysofwonder.com/.../sc_rules_en.pdf` (the original, non-2012 English rules), but that exact PDF has no CDX capture of its own (confirmed again via a fresh CDX query) and 404s even through the capture's own link, so the 2005 Rules booklet bytes remain unretrievable through this archive path. The historical-inventory part of this followup is resolved (see sources.okf.md); the original Rules-booklet-bytes gap folds into the existing src-004 followup instead, which already names the right next step (an alternate immutable copy)."
   - source_id: null
     url: "lawful immutable English 2005 first-retail component inventory document"
     failure: not_found
