@@ -22,7 +22,7 @@
       "bgg_id": 421006,
       "cohort": "rotating_focus",
       "focus_fit": "This released two-player tabletop game combines tableau-building, point-to-point area control, race tracks, set collection, and multiple immediate victory conditions.",
-      "status": "approved",
+      "status": "promoted",
       "discovery_sources": [
         "https://boardgamegeek.com/boardgame/421006/the-lord-of-the-rings-duel-for-middle-earth",
         "https://www.rprod.com/en/games/duel-for-middle-earth",
@@ -42,7 +42,8 @@
           "known_total": null,
           "percent": null
         }
-      }
+      },
+      "promoted_at": "2026-12-12T09:04:27.471Z"
     }
   ]
 }
