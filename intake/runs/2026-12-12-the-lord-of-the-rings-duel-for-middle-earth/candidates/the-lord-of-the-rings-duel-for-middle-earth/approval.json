@@ -1,0 +1,30 @@
+{
+  "schema_version": 3,
+  "decision": "approved",
+  "auditor": {
+    "name": "The Mennonite",
+    "role": "Requirements and Risk Examiner"
+  },
+  "reviewed_at": "2026-12-12T09:02:59.000Z",
+  "packet_sha256": "7199bfbfe631db0ca3664098797edd38dc1b42a8a6e3d9cbe03510e0cfeda25b",
+  "reviewed_source_ids": [
+    "src-001",
+    "src-002",
+    "src-003",
+    "src-004",
+    "src-005",
+    "src-006",
+    "src-007"
+  ],
+  "checks": {
+    "official_rules_inspected": true,
+    "independent_review_inspected": true,
+    "claims_supported": true,
+    "source_roles_distinct": true,
+    "rating_evidence_checked": true,
+    "visuals_meaningful": true,
+    "no_placeholders": true,
+    "no_generated_semantic_content": true
+  },
+  "notes": "Exact-head audit passed. The official eight-page English rulebook and four source images replayed with recorded bytes and SHA-256; the independent review replayed with the recorded hash and cited markers. The publisher HTML endpoint now returns a bot-gate response, but its receipt is an observed-at dynamic witness and its load-bearing rules evidence is independently confirmed by the static rulebook. The contact sheet and four reduced WebP derivatives are distinct, meaningful, source-linked, and hash-valid. Coverage remains honestly bounded with no rating, weight, component, card, or reception denominator manufactured."
+}
