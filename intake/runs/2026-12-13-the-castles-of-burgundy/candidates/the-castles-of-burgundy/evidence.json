@@ -1,0 +1,83 @@
+{
+  "schema_version": 3,
+  "slug": "the-castles-of-burgundy",
+  "researcher": {"name": "Bathcat", "role": "Field Intelligence and Knowledge Scout"},
+  "researched_at": "2026-12-13T06:08:00.000Z",
+  "sources": [
+    {
+      "id": "src-001",
+      "title": "The Castles of Burgundy Special Edition rulebook — Awaken Realms",
+      "roles": ["identity", "official_rules", "visual"],
+      "provenance": "official",
+      "url": "https://awakenrealms.com/images/download/CoB/CoB_Rulebook_285x210mm%20%5B28%20pages%5D.pdf",
+      "final_url": "https://awakenrealms.com/images/download/CoB/CoB_Rulebook_285x210mm%20%5B28%20pages%5D.pdf?dl=1",
+      "retrieved_at": "2026-12-13T06:07:48.552Z",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "byte_length": 19620991,
+      "sha256": "8e5822756333b3efee52a0c0e203d1a16b16a458e0b130a074d360d72c0c038f",
+      "locator": "PDF pp. 1–10: components, introduction, setup, phases, rounds, and player actions",
+      "evidence": "The game consists of 5 phases, lettered A to E, starting with phase A. Each phase consists of 5 rounds."
+    },
+    {
+      "id": "src-002",
+      "title": "The Castles of Burgundy Review — The Thoughtful Gamer",
+      "roles": ["independent_review"],
+      "provenance": "secondary",
+      "url": "https://thethoughtfulgamer.com/2018/02/19/castles-burgundy-review/",
+      "final_url": "https://thethoughtfulgamer.com/2018/02/19/castles-burgundy-review/",
+      "retrieved_at": "2026-12-13T06:07:50.244Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "byte_length": 160606,
+      "sha256": "5a15c55189a516c888733f1559716c0d50d1db9d19691022c476817399a28908",
+      "locator": "Review dated 19 February 2018; Options, Narrowing The Decision Space, and summary sections",
+      "evidence": "The dice aren’t there to punish you with randomness, but to limit the scope of your analysis to keep the game moving."
+    },
+    {
+      "id": "src-003",
+      "title": "The Castles of Burgundy Review — Tabletop Gaming",
+      "roles": ["independent_review"],
+      "provenance": "secondary",
+      "url": "https://www.tabletopgaming.co.uk/Reviews/the-castles-of-burgundy-review/",
+      "final_url": "https://www.tabletopgaming.co.uk/Reviews/the-castles-of-burgundy-review/",
+      "retrieved_at": "2026-12-13T06:07:52.834Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "byte_length": 89304,
+      "sha256": "ecf07d9eaf075f479be224424d47109eab15de5b8c89b2cddae737996ddf469c",
+      "locator": "Review dated 17 July 2020; gameplay, setup, and verdict sections",
+      "evidence": "Each turn is swift and simple in essence, but gives you a wide breadth of options"
+    },
+    {
+      "id": "src-004",
+      "title": "The Castles of Burgundy — The Dice Tower",
+      "roles": ["identity", "independent_review"],
+      "provenance": "secondary",
+      "url": "https://dicetower.com/board-game/84876",
+      "final_url": "https://dicetower.com/board-game/84876",
+      "retrieved_at": "2026-12-13T06:07:54.266Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "byte_length": 56469,
+      "sha256": "e9c7f0e7fcd095d79ad5e546bf77d02337741ac76ef1b3261a128d803d0c76ba",
+      "locator": "Game synopsis, metadata, and rules overview",
+      "evidence": "The game is played in five phases, each consisting of five rounds."
+    },
+    {
+      "id": "src-005",
+      "title": "The Castles of Burgundy review photograph — Tabletop Gaming",
+      "roles": ["visual"],
+      "provenance": "secondary",
+      "url": "https://www.tabletopgaming.co.uk/wp-content/uploads/2025/07/FS-COBv2.jpg",
+      "final_url": "https://www.tabletopgaming.co.uk/wp-content/uploads/2025/07/FS-COBv2.jpg",
+      "retrieved_at": "2026-12-13T06:14:49.834Z",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "byte_length": 66903,
+      "sha256": "4d9ce2806b9fe1aa536cd01d219cdefc86904400f1a3646ec0323457ea36b655",
+      "locator": "Review lead image asset associated with the 17 July 2020 review",
+      "evidence": "The Castles of Burgundy review image asset"
+    }
+  ]
+}

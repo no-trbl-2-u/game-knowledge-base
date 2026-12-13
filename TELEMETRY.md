@@ -414,3 +414,8 @@ deterministic tier's.
 | 2026-12-12T09:04:27Z | generate-index | games/**/*.okf.md frontmatter | 103 table ro | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
 | 2026-12-12T09:04:28Z | validate-okf | full corpus + index/sidecar freshness | 2930 files | 0 | yes | - |
 | 2026-12-12T09:05:29Z | validate-okf | full corpus + index/sidecar freshness | 2930 files | 0 | yes | - |
+| 2026-12-13T06:14:15Z | validate-okf | full corpus + index/sidecar freshness | 2930 files | 0 | yes | - |
+| 2026-12-13T06:16:07Z | validate-okf | full corpus + index/sidecar freshness | 2930 files | 0 | yes | - |
+| 2026-12-13T06:16:35Z | generate-index | games/**/*.okf.md frontmatter | 103 table ro | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
+| 2026-12-13T06:18:12Z | generate-index | games/**/*.okf.md frontmatter | 103 table ro | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
+| 2026-12-13T06:18:12Z | validate-okf | full corpus + index/sidecar freshness | 2930 files | 0 | yes | - |
