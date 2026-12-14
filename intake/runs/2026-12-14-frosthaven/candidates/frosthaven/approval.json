@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "decision": "approved",
+  "auditor": {
+    "name": "The Mennonite",
+    "role": "Requirements and Risk Examiner"
+  },
+  "reviewed_at": "2026-12-14T09:05:32.000Z",
+  "packet_sha256": "06c886bc6e664ed2829a923ad63f35d09420dfc245283acb4f3549de90c89fd2",
+  "reviewed_source_ids": ["src-001", "src-002", "src-003", "src-004", "src-005", "src-006", "src-007", "src-008", "src-009"],
+  "checks": {
+    "official_rules_inspected": true,
+    "independent_review_inspected": true,
+    "claims_supported": true,
+    "source_roles_distinct": true,
+    "rating_evidence_checked": true,
+    "visuals_meaningful": true,
+    "no_placeholders": true,
+    "no_generated_semantic_content": true
+  },
+  "notes": "Exact-head audit passed. Official rules, errata, independent reviews, dynamic source witnesses, static receipts, claim triplets, contradiction handling, and reduced visual packet were independently checked. The publisher page's 138/139 conflict remains explicitly unresolved; no exact scenario total is published."
+}
