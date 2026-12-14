@@ -108,4 +108,5 @@ The product, errata, review, and visual HTML/image surfaces were retrieved on 20
 ## Open questions
 
 - Reopen the rulebook, errata, independent reviews, and four visual derivatives during Mennonite audit.
-- Confirm the exact product-printing relationship between the current publisher page, the product-page linked rulebook, and the first-printing errata.
+- The current publisher page carries conflicting scenario-count witnesses (\"138-scenario campaign\" in the product description and \"Featuring 139 scenarios\" in the Welcome tab). No edition-specific explanation was retrieved, so the packet intentionally does not resolve the count.
+- Confirm the product-printing relationship between the current publisher page, the product-page linked rulebook, and the first-printing errata.

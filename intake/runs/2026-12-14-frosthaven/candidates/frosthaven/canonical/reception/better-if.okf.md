@@ -52,9 +52,9 @@ status: verified
   Evidence: The publisher lists one hour of setup, while IGN describes the product as physically imposing and its sorting process as substantial.
   Confidence: high
 
-- Claim: Frosthaven is better for groups willing to trade short-session accessibility for persistent campaign progression.
+- Claim: Frosthaven is better for groups willing to trade short-session accessibility for persistent campaign progression; the current product page presents a large campaign but conflicting exact scenario-count witnesses, so this packet does not select a total.
   Source: src-001, src-004, src-005
-  Evidence: The publisher describes a 138-scenario campaign; reviewers describe a 100-plus-scenario or several-hundred-hour commitment.
+  Evidence: The product description says \"a new, 138-scenario campaign\" and the Welcome to Frosthaven tab says \"Featuring 139 scenarios\"; Board Game Quest describes a 100-plus-scenario campaign and IGN describes a several-hundred-hour commitment. The exact page conflict is preserved rather than resolved by inference.
   Confidence: medium
 
 - Claim: The outpost and seasonal systems are a likely source of appeal for players who want progression outside tactical combat, but they also increase rules and bookkeeping load.

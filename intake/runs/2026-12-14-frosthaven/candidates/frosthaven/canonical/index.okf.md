@@ -50,10 +50,10 @@ Frosthaven is a cooperative 1–4 player campaign adventure from Cephalofair Gam
 
 ## Source-backed facts
 
-- Claim: The publisher describes Frosthaven as a standalone adventure with seventeen new characters, three new ancestries, more than twenty new enemies, more than one hundred new items, and a 138-scenario campaign.
+- Claim: The publisher describes Frosthaven as a standalone adventure with seventeen new characters, three new ancestries, more than twenty new enemies, more than one hundred new items, and a large campaign; the current product page contains conflicting scenario-count statements, so this packet does not assert an exact total.
   Source: src-001
-  Evidence: The official product description gives those feature counts and campaign description.
-  Confidence: high
+  Evidence: The product description says \"a new, 138-scenario campaign\" while the Welcome to Frosthaven tab says \"Featuring 139 scenarios\"; both witnesses were observed in the same current page response and no edition-specific explanation was retrieved.
+  Confidence: medium
 
 - Claim: The publisher lists Frosthaven for 1–4 players, with a 2–3 hour playtime and one-hour setup time.
   Source: src-001
