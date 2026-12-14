@@ -34,6 +34,13 @@ sources:
     provenance: official
     retrieved_at: "2026-12-14"
     notes: "Official setup and campaign scope metadata."
+  - id: "src-002"
+    title: "Frosthaven Rulebook — official product-page linked PDF"
+    url: "https://gusandco.net/wp-content/uploads/2023/06/fh-rule-book.pdf"
+    kind: rulebook_pdf
+    provenance: official
+    retrieved_at: "2026-12-14"
+    notes: "Governing rules PDF; exact receipt in evidence.json."
 confidence: high
 status: verified
 ---
