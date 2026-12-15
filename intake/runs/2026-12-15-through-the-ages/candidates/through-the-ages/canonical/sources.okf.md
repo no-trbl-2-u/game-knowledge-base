@@ -36,28 +36,28 @@ sources:
   - id: "src-004"
     title: "Through the Ages official hero image — Czech Games Edition"
     url: "https://cdn.prod.website-files.com/67d17a45b4e1484b40ea8869/67d83f91aa16e033b1c7c63d_Hero%20Image.webp"
-    kind: other
+    kind: image
     provenance: official
     retrieved_at: "2026-12-15"
     notes: "Official visual receipt; reduced WebP derivative retained privately."
   - id: "src-005"
     title: "Through the Ages official box image — Czech Games Edition"
     url: "https://cdn.prod.website-files.com/67d17a45b4e1484b40ea8869/67d83f967caa1f5b3abf6d6b_Box%20Image.webp"
-    kind: other
+    kind: image
     provenance: official
     retrieved_at: "2026-12-15"
     notes: "Official visual receipt; reduced WebP derivative retained privately."
   - id: "src-006"
     title: "Through the Ages official play image — Czech Games Edition"
     url: "https://cdn.prod.website-files.com/67d17a45b4e1484b40ea8869/67d83fc031f5164ba44322dc_Photos%2002.webp"
-    kind: other
+    kind: image
     provenance: official
     retrieved_at: "2026-12-15"
     notes: "Official visual receipt; reduced WebP derivative retained privately."
   - id: "src-007"
     title: "Through the Ages official logo image — Czech Games Edition"
     url: "https://cdn.prod.website-files.com/67d17a45b4e1484b40ea8869/67d17a45b4e1484b40ea8c67_CGE%20game%20logo.webp"
-    kind: other
+    kind: image
     provenance: official
     retrieved_at: "2026-12-15"
     notes: "Official visual receipt; reduced WebP derivative retained privately."
