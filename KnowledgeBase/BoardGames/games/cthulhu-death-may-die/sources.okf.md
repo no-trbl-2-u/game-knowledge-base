@@ -25,7 +25,7 @@ sources:
     kind: rulebook_pdf
     provenance: official
     retrieved_at: "2026-07-28"
-    notes: "CMON official 20-page PDF; downloaded and text-extracted successfully. SHA-256: 2a9d7f3b8f4380de3c45f3a0f9a2ca7a1d74eea9f6af0ebf3d67fd4e8f4a9ac1."
+    notes: "CMON official 20-page PDF; downloaded and text-extracted successfully. Audit 2026-12-15: re-verified live (HTTP 200, 20 pages, 5,712,696 bytes); the fresh digest SHA-256 bd68232abefd9f2b2904bf5a3b5c1e3db59b29f4567838c4b799d0e7b6468b11 does not match the previously recorded 2a9d7f3b8f4380de3c45f3a0f9a2ca7a1d74eea9f6af0ebf3d67fd4e8f4a9ac1 (CMON likely re-exported the file at the same URL). Content was re-checked against the rules/actions.okf.md claims (Run/Attack/Stress/Tentacles) — all still supported verbatim, so no confidence downgrade; digest corrected to the current download."
   - id: "src-003"
     title: "Cthulhu: Death May Die Review — Co-op Board Games"
     url: "https://coopboardgames.com/cooperative-board-game-reviews/cthulhu-death-may-die-review/"

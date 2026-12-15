@@ -14,11 +14,11 @@ mechanics: [action-selection, area-majority-influence, area-movement, campaign-g
 sources:
   - id: "src-001"
     title: "War of the Ring – Second Edition (English Rulebook) publication metadata — Ares Games on Issuu"
-    url: "https://issuu.com/aresgames/docs/wotr001-rulebook_en_web"
+    url: "http://web.archive.org/web/20250725202755/https://issuu.com/aresgames/docs/wotr001-rulebook_en_web"
     kind: other
     provenance: official
-    retrieved_at: "2026-10-18"
-    notes: "Official Issuu HTML metadata; exact official rules witnesses are static page-image receipts src-009 through src-018 in evidence.json."
+    retrieved_at: "2026-12-15"
+    notes: "Official Issuu HTML metadata; exact official rules witnesses are static page-image receipts src-009 through src-018 in evidence.json. Audit 2026-12-15: live issuu.com URL now returns 404 (check-links confirmed); pointed `url` at the 2025-07-25 Wayback capture instead (HTTP 200, 124,290 bytes, SHA-256 07e25c4d0a094f9a77054ffda83efd3f5d258fe486d84d3d6b57170b820f3ac7), same title/publisher metadata."
   - id: "src-009"
     title: "Ares Games official War of the Ring rulebook, Issuu page 3"
     url: "https://image.isu.pub/170411105545-d094bcb1c330429db2745895b8c172a6/jpg/page_3.jpg?width=1600"

@@ -25,7 +25,7 @@ sources:
     kind: rulebook_pdf
     provenance: official
     retrieved_at: "2026-10-14"
-    notes: "Official seven-page rules PDF; SHA-256 bb627a11c769957fbb5f26a210e3957ae27a2bad054ba9cb3b4fadc6c2ba73e."
+    notes: "Official seven-page rules PDF; SHA-256 bb627a11c769957fbb5f26a210e3957ae27a2bad054ba9cb3b4fadc6c2ba73e5. Audit 2026-12-15: re-verified live (HTTP 200, 12,325,277 bytes); the previously recorded digest was truncated by one hex character, corrected to the full SHA-256 above. Spot-checked the Actions claims in rules/actions.okf.md (Build/Network/Develop/Sell/Loan/Scout, Passing requires a discard) against the extracted PDF text — all confirmed."
   - id: "src-003"
     title: "Brass: Birmingham Review — What Board Game"
     url: "https://www.whatboardgame.com/post/brass-birmingham-review"

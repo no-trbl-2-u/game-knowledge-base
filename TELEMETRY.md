@@ -14,10 +14,6 @@ deterministic tier's.
 
 | when (UTC) | pass | scope | scanned | findings | complete | note |
 |---|---|---|---|---|---|---|
-| 2026-07-19T06:03:48Z | validate-okf | full corpus + index/sidecar freshness | 2443 files | 2 | yes | - |
-| 2026-07-19T06:05:02Z | generate-index | games/**/*.okf.md frontmatter | 55 table row | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
-| 2026-07-19T06:05:03Z | validate-okf | full corpus + index/sidecar freshness | 2444 files | 0 | yes | - |
-| 2026-07-19T06:05:22Z | validate-okf | full corpus + index/sidecar freshness | 2444 files | 0 | yes | - |
 | 2026-07-19T07:52:00Z | validate-okf | full corpus + index/sidecar freshness | 2470 files | 0 | yes | - |
 | 2026-07-19T07:53:13Z | generate-index | games/**/*.okf.md frontmatter | 55 table row | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
 | 2026-07-19T07:53:14Z | validate-okf | full corpus + index/sidecar freshness | 2470 files | 0 | yes | - |
@@ -414,3 +410,7 @@ deterministic tier's.
 | 2026-12-14T09:06:49Z | generate-index | games/**/*.okf.md frontmatter | 104 table ro | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
 | 2026-12-14T09:06:50Z | validate-okf | full corpus + index/sidecar freshness | 2942 files | 0 | yes | - |
 | 2026-12-14T09:07:33Z | validate-okf | full corpus + index/sidecar freshness | 2942 files | 0 | yes | - |
+| 2026-12-15T04:40:16Z | generate-index | games/**/*.okf.md frontmatter | 104 table ro | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
+| 2026-12-15T04:40:21Z | validate-okf | full corpus + index/sidecar freshness | 2942 files | 0 | yes | - |
+| 2026-12-15T04:45:11Z | check-links | all frontmatter url: in KnowledgeBase/ | 2202 unique  | 140 | yes | 16 dead, 124 suspect |
+| 2026-12-15T04:46:01Z | validate-okf | full corpus + index/sidecar freshness | 2942 files | 0 | yes | - |
