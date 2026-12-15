@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "decision": "approved",
+  "auditor": {
+    "name": "The Mennonite",
+    "role": "Requirements and Risk Examiner"
+  },
+  "reviewed_at": "2026-12-15T09:03:43.000Z",
+  "packet_sha256": "df177288ffc47e1cc3b106510baa2a0b2388aa1250c254dee8d74734ae758898",
+  "reviewed_source_ids": ["src-001", "src-002", "src-003", "src-004", "src-005", "src-006", "src-007"],
+  "checks": {
+    "official_rules_inspected": true,
+    "independent_review_inspected": true,
+    "claims_supported": true,
+    "source_roles_distinct": true,
+    "rating_evidence_checked": true,
+    "visuals_meaningful": true,
+    "no_placeholders": true,
+    "no_generated_semantic_content": true
+  },
+  "notes": "Exact-head audit passed. Official CGE identity, 12-page Code of Laws PDF, independent Wandering Referee reception, and four distinct visual assets were independently reopened; static receipts replayed byte-identically and the dynamic page retained identity and cited semantics. Coverage remains intentionally bounded and weight UNKNOWN."
+}
