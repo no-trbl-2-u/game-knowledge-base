@@ -96,25 +96,25 @@ followups:
     failure: other
     fallback: "The captured 1 MiB prefix is byte-identical to current, and current equals the complete 2024-02-20 archive object."
     retry_needs: wayback_snapshot
-    notes: "The 2023 object itself is capture-truncated: x-archive-orig-content-length 1048576 versus crawler length 6075325. Alternate modifiers expose the same prefix; beyond-prefix Range falls forward to the 2024 object by Memento-Datetime/x-archive-src, so chunking cannot recover the missing 2023 tail. Need immutable first-retail bytes or publisher bridge."
+    notes: "The 2023 object itself is capture-truncated: x-archive-orig-content-length 1048576 versus crawler length 6075325. Alternate modifiers expose the same prefix; beyond-prefix Range falls forward to the 2024 object by Memento-Datetime/x-archive-src, so chunking cannot recover the missing 2023 tail. Need immutable first-retail bytes or publisher bridge. Retried 2026-12-16 (librarian): web.archive.org was intermittently unreachable this pass (connection refused on repeated attempts), but one successful fetch of this exact URL reproduced the identical 1,048,576-byte (1 MiB) truncated prefix. The capture-truncation condition is unchanged; wayback_snapshot stands."
   - source_id: "src-002"
     url: "https://web.archive.org/web/20231129182438id_/https://awakenrealms.com/images/download/Nemesis_Lockdown/ENG/Nemesis_LD_Room_Sheet_280x280mm_bleed3mm-4-pages.pdf"
     failure: other
     fallback: "The captured 1 MiB prefix and complete later archive object match current."
     retry_needs: wayback_snapshot
-    notes: "Same genuine archive capture-truncation condition as the rulebook; chunking cannot recover the 2023 tail. Need complete first-retail aid bytes or publisher bridge."
+    notes: "Same genuine archive capture-truncation condition as the rulebook; chunking cannot recover the 2023 tail. Need complete first-retail aid bytes or publisher bridge. Retried 2026-12-16 (librarian): web.archive.org was intermittently unreachable (connection refused) during this pass; this specific URL was not successfully re-fetched, but the sibling rulebook capture (src-001) reproduced the same 1 MiB truncation, so the condition on this object is assumed unchanged. wayback_snapshot stands; a future pass should re-verify this exact URL when archive.org is stable."
   - source_id: "src-005"
     url: "https://support.awakenrealms.com/support/solutions/folders/42000113456"
     failure: other
     fallback: "The current folder is fully enumerated at six articles; only the Status-marker article supplies target-core correction law."
     retry_needs: wayback_snapshot
-    notes: "Current accessible inventory is closed. Need historical FAQ/support history beyond the complete current folder; wrapper hash drift is not semantic drift."
+    notes: "Current accessible inventory is closed. Need historical FAQ/support history beyond the complete current folder; wrapper hash drift is not semantic drift. Retried 2026-12-16 (librarian): folder still reachable (HTTP 200, 22,024 bytes); article listing is client-rendered JS and was not re-enumerated this pass. wayback_snapshot stands; a future pass should target a historical capture of this folder."
   - source_id: null
     url: "https://shop.asmodee.com/nemesis-lockdown-nemld01"
     failure: blocked
     fallback: "Search result exposed Item No. NEMLD01; no body claim relies on the blocked page."
     retry_needs: wayback_snapshot
-    notes: "Need official retail SKU/UPC/publication receipt and first-print markers. Retried 2026-09-04 (librarian): live shop.asmodee.com still HTTP 403, and browser escalation is not the blocker, so browser_fetch is the wrong route. Switched retry_needs to wayback_snapshot because the Wayback availability API CONFIRMS a capture exists — http://web.archive.org/web/20230529174739/https://shop.asmodee.com/nemesis-lockdown-nemld01 (status 200, timestamp 20230529174739). Retrieval was not completed this pass: web.archive.org returned HTTP 429 rate-limiting to both curl and a real browser session throughout the run. Environmental throttle, not a missing document. Next pass should fetch that exact capture URL and read the SKU/EAN block."
+    notes: "Need official retail SKU/UPC/publication receipt and first-print markers. Retried 2026-09-04 (librarian): live shop.asmodee.com still HTTP 403, and browser escalation is not the blocker, so browser_fetch is the wrong route. Switched retry_needs to wayback_snapshot because the Wayback availability API CONFIRMS a capture exists — http://web.archive.org/web/20230529174739/https://shop.asmodee.com/nemesis-lockdown-nemld01 (status 200, timestamp 20230529174739). Retrieval was not completed this pass: web.archive.org returned HTTP 429 rate-limiting to both curl and a real browser session throughout the run. Environmental throttle, not a missing document. Next pass should fetch that exact capture URL and read the SKU/EAN block. Retried 2026-12-16 (librarian): the 429 throttle has lifted and the exact capture (http://web.archive.org/web/20230529174739/https://shop.asmodee.com/nemesis-lockdown-nemld01) was successfully retrieved in full. It confirms Item No. NEMLD01 (already known) but exposes no UPC/EAN/GTIN or publication-date field — the retailer page never carried that data, so the SKU/UPC/publication-receipt denominator remains open. wayback_snapshot is resolved for this specific lead; a different document type (official SKU/UPC registry or box-scan receipt) is needed next."
   - source_id: null
     url: "lawful immutable English 2022 first-retail component/card/face document corpus"
     failure: not_found

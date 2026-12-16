@@ -32,13 +32,13 @@ followups:
     failure: other
     fallback: "Bounded CDX inventory found rules-tln.pdf, pre-target dow-faq.pdf, base rules, and Warring Colonies rules."
     retry_needs: manual_review
-    notes: "Need independent authority-inventory confirmation that no target FAQ/errata/module sheet is omitted."
+    notes: "Need independent authority-inventory confirmation that no target FAQ/errata/module sheet is omitted. Retried 2026-12-16 (librarian): re-ran the CDX query; the bounded inventory is unchanged at four distinct PDFs (dow-faq.pdf, rules-tln.pdf, rules-wc.pdf, rules.pdf). No new object has appeared; manual_review stands."
   - source_id: null
     url: "https://www.fantasyflightgames.com/en/products/dead-of-winter-the-long-night/"
     failure: blocked
     fallback: "Plaid Hat live and archived primary sources."
     retry_needs: manual_review
-    notes: "HTTP 403 Cloudflare is not evidence of absence. Retried 2026-09-04 (librarian): still HTTP 403, and a real headless Chromium session (Playwright) against fantasyflightgames.com was held at the Cloudflare 'Performing security verification' interstitial without clearing. The Wayback availability API also returns an empty `archived_snapshots` object for this exact URL, so no archive fallback exists. browser_fetch is exhausted for this domain from this environment; downgraded to manual_review. Still not evidence of absence."
+    notes: "HTTP 403 Cloudflare is not evidence of absence. Retried 2026-09-04 (librarian): still HTTP 403, and a real headless Chromium session (Playwright) against fantasyflightgames.com was held at the Cloudflare 'Performing security verification' interstitial without clearing. The Wayback availability API also returns an empty `archived_snapshots` object for this exact URL, so no archive fallback exists. browser_fetch is exhausted for this domain from this environment; downgraded to manual_review. Still not evidence of absence. Retried 2026-12-16 (librarian): the URL now 404s outright (was 403) — FFG has removed the page in a site restructuring rather than blocking it (see arkham-horror-the-card-game and dead-of-winter-a-crossroads-game scout reports for the sibling pattern on this domain). Still not evidence of absence; manual_review stands."
 confidence: high
 status: needs_followup
 ---

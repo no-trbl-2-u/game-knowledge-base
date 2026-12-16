@@ -68,7 +68,7 @@ followups:
     failure: blocked
     fallback: "Target Plaid Hat rulebook/FAQ, transfer page, known archived FFG capture, and direct PH1000 comparison receipt."
     retry_needs: manual_review
-    notes: "Need an authoritative bounded live/archived FFG support inventory beyond inspected captures; no absence claim."
+    notes: "Need an authoritative bounded live/archived FFG support inventory beyond inspected captures; no absence claim. Retried 2026-12-16 (librarian): the URL now 301-redirects to https://www.fantasyflightgames.com/productlines/ (generic index, HTTP 200), not a dedicated product page — FFG has retired the standalone Dead of Winter page in a site restructuring, rather than blocking it. No new bounded support inventory surfaced; manual_review stands and no absence claim follows from this."
 confidence: high
 status: needs_followup
 last_verified: "2026-07-31"

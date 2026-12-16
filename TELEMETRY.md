@@ -14,12 +14,6 @@ deterministic tier's.
 
 | when (UTC) | pass | scope | scanned | findings | complete | note |
 |---|---|---|---|---|---|---|
-| 2026-07-19T06:03:48Z | validate-okf | full corpus + index/sidecar freshness | 2443 files | 2 | yes | - |
-| 2026-07-19T06:05:02Z | generate-index | games/**/*.okf.md frontmatter | 55 table row | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
-| 2026-07-19T06:05:03Z | validate-okf | full corpus + index/sidecar freshness | 2444 files | 0 | yes | - |
-| 2026-07-19T06:05:22Z | validate-okf | full corpus + index/sidecar freshness | 2444 files | 0 | yes | - |
-| 2026-07-19T07:52:00Z | validate-okf | full corpus + index/sidecar freshness | 2470 files | 0 | yes | - |
-| 2026-07-19T07:53:13Z | generate-index | games/**/*.okf.md frontmatter | 55 table row | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
 | 2026-07-19T07:53:14Z | validate-okf | full corpus + index/sidecar freshness | 2470 files | 0 | yes | - |
 | 2026-07-20T06:04:14Z | validate-okf | full corpus + index/sidecar freshness | 2482 files | 0 | yes | - |
 | 2026-07-20T06:04:14Z | generate-index | games/**/*.okf.md frontmatter | 57 table row | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
@@ -416,3 +410,7 @@ deterministic tier's.
 | 2026-12-14T09:07:33Z | validate-okf | full corpus + index/sidecar freshness | 2942 files | 0 | yes | - |
 | 2026-12-15T06:18:02Z | generate-index | games/**/*.okf.md frontmatter | 104 table ro | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
 | 2026-12-15T06:18:04Z | validate-okf | full corpus + index/sidecar freshness | 2942 files | 0 | yes | - |
+| 2026-12-16T05:19:46Z | validate-okf | full corpus + index/sidecar freshness | 2954 files | 0 | yes | - |
+| 2026-12-16T05:31:44Z | validate-okf | full corpus + index/sidecar freshness | 2954 files | 0 | yes | - |
+| 2026-12-16T05:33:18Z | generate-index | games/**/*.okf.md frontmatter | 105 table ro | 0 | yes | wrote KnowledgeBase/BoardGames/INDEX.okf.md |
+| 2026-12-16T05:33:21Z | validate-okf | full corpus + index/sidecar freshness | 2954 files | 0 | yes | - |

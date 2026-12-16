@@ -54,13 +54,13 @@ followups:
     failure: other
     fallback: "The four complete book sections were inspected and summarized, but their F3147/2021 printing relationship to BGG's 2018 3-5-player record is not proven."
     retry_needs: manual_review
-    notes: "Obtain and compare a first-print 2018 English rulebook/component manifest or an official Avalon Hill statement that F3147 is rules-identical."
+    notes: "Obtain and compare a first-print 2018 English rulebook/component manifest or an official Avalon Hill statement that F3147 is rules-identical. Retried 2026-12-16 (librarian): the F3147 PDF is still reachable (HTTP 200) at the same URL; no official statement or first-print manifest tying it to the 2018 record has surfaced. manual_review stands; this denominator remains UNKNOWN absent that statement or manifest."
   - source_id: "src-002"
     url: "https://instructions.hasbro.com/en-us/instruction/avalon-hill-betrayal-legacy-role-playing-haunted-narrative-board-game"
     failure: other
     fallback: "Hasbro exposes titles/counts but not complete ordered readouts for the Legacy decks, Purgatory deck, Folium Infernum rules stickers, sealed box, or sealed envelope."
     retry_needs: manual_review
-    notes: "An official component scan/readout inventory is required; do not spoil campaign content publicly. Physical-copy acquisition is out of scope for this corpus; absent an official readout this denominator stays permanently UNKNOWN."
+    notes: "An official component scan/readout inventory is required; do not spoil campaign content publicly. Physical-copy acquisition is out of scope for this corpus; absent an official readout this denominator stays permanently UNKNOWN. Retried 2026-12-16 (librarian): Hasbro's instruction page is still reachable (HTTP 200) with the same title/count-only exposure, no ordered readout. manual_review stands; permanently UNKNOWN per OKF_SPEC.md."
 confidence: high
 status: needs_followup
 last_verified: "2026-07-31"
