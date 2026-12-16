@@ -50,7 +50,7 @@ This is the first Bathcat packet for the wishlist's unchecked BGG top-ranked bac
 
 - Rules denominator: one retrieved English first-edition governing rulebook; one bounded governing-rules document recorded, so rules coverage is 1/1.
 - Factual denominator: UNKNOWN; the packet records sixteen source-backed factual or visual ledger entries and does not estimate a complete component or card total.
-- Visual ledger: four distinct reduced WebP page-overview derivatives from the official rulebook, each with an exact SHA-256, plus a derived contact sheet. The contact sheet was visually inspected and contains four distinct, nonblank information-rich panels.
+- Visual ledger: four distinct reduced WebP derivatives of Board Game Quest review photographs, each with an exact SHA-256, plus a derived contact sheet. The contact sheet was visually inspected and contains four distinct, nonblank information-rich panels.
 
 ## Open questions
 
