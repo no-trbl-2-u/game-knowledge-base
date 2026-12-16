@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "decision": "approved",
+  "auditor": {
+    "name": "The Mennonite",
+    "role": "Requirements and Risk Examiner"
+  },
+  "reviewed_at": "2026-12-16T09:04:33.000Z",
+  "packet_sha256": "b6491a585468ac3a2502c26133552e7564937ad852f71e3bc97d0e8695e93861",
+  "reviewed_source_ids": ["src-001", "src-002", "src-003", "src-004", "src-005", "src-006"],
+  "checks": {
+    "official_rules_inspected": true,
+    "independent_review_inspected": true,
+    "claims_supported": true,
+    "source_roles_distinct": true,
+    "rating_evidence_checked": true,
+    "visuals_meaningful": true,
+    "no_placeholders": true,
+    "no_generated_semantic_content": true
+  },
+  "notes": "Exact-head audit passed. The English first-edition rulebook, independent review, four visual receipts, claim witnesses, and reduced contact sheet were independently reopened; static receipts replayed exactly, dynamic review semantics remained stable, and unknown denominators remain explicit."
+}
