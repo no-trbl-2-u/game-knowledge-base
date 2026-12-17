@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "decision": "approved",
+  "auditor": {
+    "name": "The Mennonite",
+    "role": "Requirements and Risk Examiner"
+  },
+  "reviewed_at": "2026-12-17T09:04:00Z",
+  "packet_sha256": "1befa47f9331b74b4554f38b3cdc811221902bded675817519bb8ff9b8622760",
+  "reviewed_source_ids": ["src-001", "src-002", "src-003"],
+  "checks": {
+    "official_rules_inspected": true,
+    "independent_review_inspected": true,
+    "claims_supported": true,
+    "source_roles_distinct": true,
+    "rating_evidence_checked": true,
+    "visuals_meaningful": true,
+    "no_placeholders": true,
+    "no_generated_semantic_content": true
+  },
+  "notes": "Fresh exact-head audit passed. The static rulebook and JPEG replayed byte-for-byte; the dynamic review retained identity, cited excerpts, and load-bearing semantics despite wrapper drift. The prior unsupported 2–6 claim is narrowed to the supported upper bound. Visual hashes and contact sheet were verified; factual denominator remains UNKNOWN rather than manufactured. Pre-approval intake-complete failure is expected workflow state."
+}

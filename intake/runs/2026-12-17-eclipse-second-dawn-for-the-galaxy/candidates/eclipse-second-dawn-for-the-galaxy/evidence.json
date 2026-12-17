@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "slug": "eclipse-second-dawn-for-the-galaxy",
+  "researcher": {"name": "Bathcat", "role": "Field Intelligence and Knowledge Scout"},
+  "researched_at": "2026-12-17T00:20:00.000Z",
+  "sources": [
+    {
+      "id": "src-001",
+      "title": "Eclipse: Second Dawn for the Galaxy English rulebook",
+      "roles": ["official_rules", "visual"],
+      "provenance": "official",
+      "url": "https://cdn.1j1ju.com/medias/bb/af/07-eclipse-second-dawn-for-the-galaxy-rulebook.pdf",
+      "final_url": "https://cdn.1j1ju.com/medias/bb/af/07-eclipse-second-dawn-for-the-galaxy-rulebook.pdf",
+      "retrieved_at": "2026-12-17T00:12:41.467Z",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "byte_length": 11071677,
+      "sha256": "11853e30ee828569946a7c7b18ee0d968dc4de0d4de9728e685636dfba058548",
+      "locator": "PDF pp. 2–3 identity/components; pp. 4–6 setup and round flow; pp. 7–15 exploration, influence, combat, and actions; pp. 16–18 scoring and end of game",
+      "evidence": "After eight Rounds the game ends,and victory is awardedto the player with the most Victory Points (VP)."
+    },
+    {
+      "id": "src-002",
+      "title": "Eclipse: Second Dawn for the Galaxy Review — Meeple Mountain",
+      "roles": ["independent_review"],
+      "provenance": "secondary",
+      "url": "https://www.meeplemountain.com/reviews/eclipse-second-dawn-for-the-galaxy-review/",
+      "final_url": "https://www.meeplemountain.com/reviews/eclipse-second-dawn-for-the-galaxy-review/",
+      "retrieved_at": "2026-12-17T00:05:59.781Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "byte_length": 252330,
+      "sha256": "57b8b7d6343e7e7f05dd226a6eb6136111107ad621618b057180b989ec13433a",
+      "locator": "Review body, published 2023-05-20; rules overview, combat, scoring, pacing, and reception assessment",
+      "evidence": "The galaxy is on the brink of war, but only one civilization will reign supreme."
+    },
+    {
+      "id": "src-003",
+      "title": "Eclipse: Second Dawn for the Galaxy review header image — Meeple Mountain",
+      "roles": ["visual"],
+      "provenance": "secondary",
+      "url": "https://www.meeplemountain.com/wp-content/uploads/2023/05/eclipse-second-dawn-galaxy-review-header.jpg",
+      "final_url": "https://www.meeplemountain.com/wp-content/uploads/2023/05/eclipse-second-dawn-galaxy-review-header.jpg",
+      "retrieved_at": "2026-12-17T00:06:09.384Z",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "byte_length": 34025,
+      "sha256": "792df24a6ffdf93f037d90c15a262db867d896560d9ac8b0769b3bc4d87c284f",
+      "locator": "Review header image; reduced WebP derivative retained for private visual analysis",
+      "evidence": "Reduced review image retained for private visual analysis."
+    }
+  ]
+}
