@@ -39,7 +39,7 @@ status: verified
 
 ## Summary
 
-Eclipse: Second Dawn for the Galaxy is a 2020 English retail 4X strategy game for 2–6 players. Players expand across a modular galaxy, research technologies, build and upgrade fleets, manage an action economy, and resolve battles with dice. This packet is limited to the base game and does not claim an exhaustive component, technology, faction, or rating denominator.
+Eclipse: Second Dawn for the Galaxy is a 2020 English retail 4X strategy game supporting play for up to six players. Players expand across a modular galaxy, research technologies, build and upgrade fleets, manage an action economy, and resolve battles with dice. This packet is limited to the base game and does not claim an exhaustive component, technology, faction, or rating denominator.
 
 ## Source-backed facts
 
