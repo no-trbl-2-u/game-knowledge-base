@@ -22,7 +22,7 @@
       "bgg_id": 173346,
       "cohort": "rotating_focus",
       "focus_fit": "This released physical two-player civilization game combines card drafting, tableau building, resource management, set collection, and military or scientific race endings.",
-      "status": "approved",
+      "status": "promoted",
       "discovery_sources": [
         "https://boardgamegeek.com/boardgame/173346/7-wonders-duel",
         "https://www.rprod.com/en/games/7-wonders-duel",
@@ -42,7 +42,8 @@
           "known_total": null,
           "percent": null
         }
-      }
+      },
+      "promoted_at": "2026-12-18T09:04:57.507Z"
     }
   ]
 }
