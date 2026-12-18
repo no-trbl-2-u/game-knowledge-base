@@ -26,6 +26,20 @@ sources:
     provenance: secondary
     retrieved_at: "2026-12-18"
     notes: "Independent review used only for reception context."
+  - id: "src-006"
+    title: "7 Wonders Duel Wikipedia wikitext identity record"
+    url: "https://en.wikipedia.org/w/api.php?action=parse&page=7_Wonders_Duel&prop=wikitext&format=json"
+    kind: other
+    provenance: secondary
+    retrieved_at: "2026-12-18"
+    notes: "Identity receipt for BGG ID 173346 via the retrieved Wikipedia wikitext."
+  - id: "src-007"
+    title: "7 Wonders Duel Wikipedia plain-text extract"
+    url: "https://en.wikipedia.org/w/api.php?action=query&titles=7_Wonders_Duel&prop=extracts&explaintext=1&format=json"
+    kind: other
+    provenance: secondary
+    retrieved_at: "2026-12-18"
+    notes: "Identity receipt for the title, publisher, and 2015 publication year."
 confidence: high
 status: verified
 ---

@@ -40,6 +40,20 @@ sources:
     provenance: official
     retrieved_at: "2026-12-18"
     notes: "Official card asset; reduced derivative retained in the private visual packet."
+  - id: "src-006"
+    title: "7 Wonders Duel Wikipedia wikitext identity record"
+    url: "https://en.wikipedia.org/w/api.php?action=parse&page=7_Wonders_Duel&prop=wikitext&format=json"
+    kind: other
+    provenance: secondary
+    retrieved_at: "2026-12-18"
+    notes: "Identity receipt for BGG ID 173346 via the retrieved Wikipedia wikitext."
+  - id: "src-007"
+    title: "7 Wonders Duel Wikipedia plain-text extract"
+    url: "https://en.wikipedia.org/w/api.php?action=query&titles=7_Wonders_Duel&prop=extracts&explaintext=1&format=json"
+    kind: other
+    provenance: secondary
+    retrieved_at: "2026-12-18"
+    notes: "Identity receipt for the title, publisher, and 2015 publication year."
   - id: "src-005"
     title: "7 Wonders: Duel Age I layout image — Board Game Quest"
     url: "https://www.boardgamequest.com/wp-content/uploads/2017/01/7-Wonders-Duel-Age-1.jpg"
@@ -59,7 +73,7 @@ The packet uses one official governing rulebook, one independent written review,
 
 - Claim: The official rules receipt is a static English PDF captured from the Repos Production CDN.
   Source: src-001
-  Evidence: "7 Wonders Duel is a game for 2 players" and the PDF receipt records HTTP 200 with an exact SHA-256.
+  Evidence: "Military and scientific victories can happen at any time and end the game immediately." The receipt records HTTP 200 with an exact SHA-256.
   Confidence: high
 
 - Claim: Board Game Quest is a separate organizational domain from the official rules source and supplies independent reception evidence.
