@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "decision": "approved",
+  "auditor": {
+    "name": "The Mennonite",
+    "role": "Requirements and Risk Examiner"
+  },
+  "reviewed_at": "2026-12-18T09:03:12.000Z",
+  "packet_sha256": "b0101310cafb815b717e0a8c5ccd81dfa068a5be39338ba94ebf14943df740c7",
+  "reviewed_source_ids": ["src-001", "src-002", "src-003", "src-004", "src-005", "src-006", "src-007"],
+  "checks": {
+    "official_rules_inspected": true,
+    "independent_review_inspected": true,
+    "claims_supported": true,
+    "source_roles_distinct": true,
+    "rating_evidence_checked": true,
+    "visuals_meaningful": true,
+    "no_placeholders": true,
+    "no_generated_semantic_content": true
+  },
+  "notes": "Exact-head audit reopened the official static PDF, independent review, identity receipts, and all visual assets. Static receipts replayed byte-for-byte; dynamic review identity and cited semantics survived. All changed documents declare local sources for non-null metadata, claim triplets are supported, visual hashes match, and staged intake gates pass. Coverage remains honestly bounded to the English base game; rating and complexity remain unknown rather than inferred."
+}
