@@ -27,6 +27,13 @@ sources:
     provenance: secondary
     retrieved_at: "2026-12-19"
     notes: "Independent written reception review, published 2016-11-24."
+  - id: "src-006"
+    title: "A Feast for Odin Wikipedia wikitext identity record"
+    url: "https://en.wikipedia.org/w/api.php?action=parse&page=A_Feast_for_Odin&prop=wikitext&format=json"
+    kind: other
+    provenance: secondary
+    retrieved_at: "2026-12-19"
+    notes: "Retrieved identity evidence supports game.bgg_id 177736, title A Feast for Odin, publisher Feuerland Spiele, and year 2016."
   - id: "src-003"
     title: "A Feast for Odin official hero image"
     url: "https://www.feuerland-spiele.de/fileadmin/game/Die_Daenen/Odin_Daenen_HS.jpg"

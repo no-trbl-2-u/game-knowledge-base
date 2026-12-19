@@ -26,6 +26,13 @@ sources:
     provenance: secondary
     retrieved_at: "2026-12-19"
     notes: "Independent review used only for reported friction and accessibility context."
+  - id: "src-006"
+    title: "A Feast for Odin Wikipedia wikitext identity record"
+    url: "https://en.wikipedia.org/w/api.php?action=parse&page=A_Feast_for_Odin&prop=wikitext&format=json"
+    kind: other
+    provenance: secondary
+    retrieved_at: "2026-12-19"
+    notes: "Retrieved identity evidence supports game.bgg_id 177736, title A Feast for Odin, publisher Feuerland Spiele, and year 2016."
 confidence: medium
 status: verified
 ---
