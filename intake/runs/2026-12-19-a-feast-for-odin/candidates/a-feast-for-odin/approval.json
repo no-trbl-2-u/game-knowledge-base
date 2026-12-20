@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "decision": "approved",
+  "auditor": {
+    "name": "The Mennonite",
+    "role": "Requirements and Risk Examiner"
+  },
+  "reviewed_at": "2026-12-20T03:05:54.000Z",
+  "packet_sha256": "ad944f3e89e209bc24fcc4d457861e13982c56fd291715b72bbd4b49b2e15bf3",
+  "reviewed_source_ids": ["src-001", "src-002", "src-003", "src-004", "src-005", "src-006", "src-007"],
+  "checks": {
+    "official_rules_inspected": true,
+    "independent_review_inspected": true,
+    "claims_supported": true,
+    "source_roles_distinct": true,
+    "rating_evidence_checked": true,
+    "visuals_meaningful": true,
+    "no_placeholders": true,
+    "no_generated_semantic_content": true
+  },
+  "notes": "Exact-head audit reopened the official 24-page PDF, independent review, identity receipts, and three visual sources. Static PDF and image receipts matched; dynamic review semantics survived wrapper drift. Claim-level provenance, bounded UNKNOWN coverage, visual hashes, and repository gates passed."
+}
