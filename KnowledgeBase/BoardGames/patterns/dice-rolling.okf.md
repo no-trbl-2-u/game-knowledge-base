@@ -9,7 +9,7 @@ status: draft
 
 ## Summary
 
-Evidence is thin: of the eight dice-rolling games checked, only four have a claim
+Evidence is thin: of the dice-rolling games checked so far, only five have a claim
 that is actually about dice specifically rather than randomness in general
 (hoplomachus-remastered, root, and the-quacks-of-quedlinburg carry the
 dice-rolling tag but their reception docs never single out dice mechanics by
@@ -18,9 +18,11 @@ detail tying it to the dice mechanism). Where dice are discussed directly, the
 same lever recurs: giving players a way to choose or convert around a roll
 (dice-or-card resolution, character-specific dice pools) reads as thoughtful,
 while unmediated crit/fail swings read as an accessibility and communication
-risk. Two of the four contributing games (kingdom-death-monster,
-too-many-bones) are still `needs_followup`, so this pattern should be treated
-as a working hypothesis, not a settled consensus.
+risk. Eclipse: Second Dawn for the Galaxy adds the sharpest unmediated-swing
+case yet: combat dice variance with no catch-up mechanic at all, so a bad roll
+can make a multi-round investment unrecoverable rather than merely costly. Two of the five
+contributing games (kingdom-death-monster, too-many-bones) are still `needs_followup`, so
+this pattern should be treated as a working hypothesis, not a settled consensus.
 
 ## Evidence by game
 
@@ -39,6 +41,10 @@ as a working hypothesis, not a settled consensus.
   critical hits/failures as core mechanisms, but the doc explicitly flags
   that consensus strength on this axis is not established from the material
   fetched, confidence: low
+- eclipse-second-dawn-for-the-galaxy (src-002): the review reports a player can
+  "whiff a few crucial dice rolls" and see a multi-round fleet investment
+  "absolutely demolished," with no catch-up mechanic offered to recover,
+  confidence: medium
 
 ## Where it works
 
@@ -61,6 +67,10 @@ as a working hypothesis, not a settled consensus.
   as a barrier to onboarding for players who don't already understand them,
   i.e., dice-pool literacy itself is a friction point for new players,
   confidence: medium.
+- eclipse-second-dawn-for-the-galaxy (src-002): unmitigated combat dice
+  variance combined with the explicit absence of a catch-up mechanic is this
+  corpus's clearest case of dice swings compounding into an unrecoverable
+  setback rather than a one-round cost, confidence: medium.
 
 ## Coverage gaps
 

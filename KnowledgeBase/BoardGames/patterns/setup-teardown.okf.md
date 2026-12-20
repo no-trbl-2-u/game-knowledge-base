@@ -13,9 +13,9 @@ Setup/teardown friction in this corpus splits into two flavors: raw physical
 footprint (board/box size, card/chip volume) and administrative labor
 (re-sorting cards to owners, matching module sets, timed setup/teardown
 windows). Heavier campaign or highly-produced games (Gloomhaven, Kingdom
-Death: Monster, Slay the Spire) pay the steepest physical-scale tax; lighter
+Death: Monster, Slay the Spire, Frosthaven) pay the steepest physical-scale tax; lighter
 co-op deckbuilders (Aeon's End, Marvel Champions, Legendary Encounters) pay
-it in between-session sorting labor instead. The clearest positive pattern is
+it in between-session sorting labor instead. Great Western Trail adds a third shape entirely: setup *variety* rather than setup *cost* — the same randomized-location mechanism that avoids repetitive play is itself the setup-time variable. The clearest positive pattern is
 that *in-session* administration and *between-session* teardown are separable
 problems — a streamlined turn structure can coexist with a tedious
 box-closing ritual. Evidence spans several surveyed games but remains shallow
@@ -33,6 +33,8 @@ design reviewers praised as having solved the problem outright.
 - marvel-champions-the-card-game (src-004): The reviewer flags manual post-game teardown — character-specific cards must be re-sorted by hand or players risk hunting for one hero's Obligations mixed into another's deck, confidence: high
 - slay-the-spire-the-board-game (src-007, src-010): Rolling in the Meep dislikes fiddly cube/effect tracking and a "massive box/table footprint"; Miniature Market snippets independently call setup "a little lengthy" and "a bit heavy", confidence: high
 - the-quacks-of-quedlinburg (src-006): A reviewer warns that ingredient books must be matched to the correct box set at setup or the game becomes "wildly unbalanced," turning module selection into a setup-accuracy risk, confidence: medium
+- great-western-trail (src-002): Board Game Quest reports that using only the basic neutral-building locations makes "the overall patterns of play and strategies feel repetitive," while the randomized-location variant creates "new challenges," confidence: medium
+- frosthaven (src-001, src-005): the publisher lists one hour of setup time, and IGN separately describes the product as physically imposing with a substantial sorting process, confidence: high
 
 ## Where it works
 
@@ -49,7 +51,8 @@ design reviewers praised as having solved the problem outright.
 - legendary-encounters-an-alien-deck-building-game (src-005): a ~600-card set with inserts implies heavy sorting overhead, confidence: medium
 - marvel-champions-the-card-game (src-004): post-game teardown requires manually re-sorting character-specific cards back to their owners, confidence: high
 - the-quacks-of-quedlinburg (src-006): mismatched ingredient-book sets at setup can silently unbalance the game, confidence: medium
+- frosthaven (src-001, src-005): one hour of setup plus a physically imposing, sort-heavy product compound into the heaviest setup-time claim in this corpus, confidence: high
 
 ## Coverage gaps
 
-Nearly all evidence here is complaint-only — reviewers name the friction (time, weight, sorting) but rarely credit a design with actually solving it; only Marvel Champions supplies a partial counter-example, and only for in-session upkeep, not teardown. The corpus would benefit from a game whose setup/teardown design was itself praised as a solved problem (e.g. app-guided setup, snap-in trays, or pre-bagged campaign packaging) to give this pattern a genuine "where it works" anchor beyond one partial case.
+Nearly all evidence here is complaint-only — reviewers name the friction (time, weight, sorting) but rarely credit a design with actually solving it; only Marvel Champions supplies a partial counter-example, and only for in-session upkeep, not teardown. The corpus would benefit from a game whose setup/teardown design was itself praised as a solved problem (e.g. app-guided setup, snap-in trays, or pre-bagged campaign packaging) to give this pattern a genuine "where it works" anchor beyond one partial case. Two games checked this pass contributed nothing usable: eclipse-second-dawn-for-the-galaxy's better-if doc explicitly frames its setup/rules-surface concern as "an open design question rather than a measured consensus complaint," and through-the-ages' better-if doc explicitly says its sources give "no setup duration" and frames setup-teardown friction as "an open research question rather than an asserted problem" — both were excluded rather than forced into a claim their own sourcing doesn't support.

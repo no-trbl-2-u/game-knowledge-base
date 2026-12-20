@@ -27,6 +27,11 @@ card/faction count — is what draws criticism.
   perceived-completeness pressure — "having them all is the ideal
   experience" — and that "the Law of Root booklet itself even heightens the
   feeling of incompleteness," confidence: medium
+- 7-wonders-duel (src-002): Board Game Quest reports "there's little variety
+  in the cards available" in the base card display and suggests "an
+  expansion with more cards could alleviate this," framing expansion content
+  as the fix for base-game staleness rather than a completeness tax,
+  confidence: medium
 
 ## Where it works
 
@@ -52,4 +57,7 @@ direct player-count survey data. Games with large, ongoing expansion
 catalogs — living card games (e.g. other LCGs beyond Arkham), legacy games,
 and app-supported games with frequent content drops — would test whether
 this "completeness pressure" framing holds outside campaign/asymmetric-board
-designs.
+designs. 7 Wonders Duel adds a distinct variant worth tracking separately
+from "completeness pressure": base-card-pool staleness in a small, fixed
+two-player card game, where the proposed fix is more content rather than a
+perceived gap in an existing product line.

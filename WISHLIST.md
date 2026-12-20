@@ -7,6 +7,9 @@ BoardGames intake candidates and never create `intake-gap` issues.
 
 - [x] [The Quacks of Quedlinburg](KnowledgeBase/BoardGames/games/the-quacks-of-quedlinburg/) — push-your-luck bust economy and rubber-band catch-up reception (covered 2026-07-05)
 - [ ] card costing benchmarks (MTG mana curve + goldfish clock, Hearthstone vanilla test, Dominion Big Money baseline) — price-experiment needs costing prior art with reception evidence
+- [ ] A multi-win-condition race/duel or classic area-majority euro (Root, Scythe, and Terra Mystica are already in the corpus and worth revisiting first) with reviewer commentary specifically naming race-pacing, runaway-leader risk, or area-control legibility; wanted to deepen patterns/race.okf.md and patterns/area-majority-influence.okf.md beyond their current single-game (lotr-duel) evidence base
+- [ ] A card-tableau or engine-building euro with reviewer commentary specifically about engine ramp-up/snowball feel (not just general strategic depth); wanted to deepen patterns/engine-building.okf.md beyond its current single-game (through-the-ages) evidence base
+- [ ] A 2-player duel with genuinely distinct per-side mechanical powers (not just reskinned factions) and reviewer commentary on whether the asymmetry feels mechanically meaningful; wanted to contrast against The Lord of the Rings: Duel for Middle-earth's thematic-only asymmetry in patterns/balance-faction-asymmetry.okf.md
 ## Digital-game research leads — not BoardGames intake
 
 - [ ] Astrea: Six-Sided Oracles — dice-builder analysis (no-blank-faces design, corruption/purify economy); wanted for spec 33 dice-as-equipment prior art

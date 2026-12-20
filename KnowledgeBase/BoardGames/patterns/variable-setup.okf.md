@@ -15,10 +15,12 @@ sub-pool (few fear/blight cards, no modules yet unlocked, mismatched module
 sets) turns the same mechanic into a source of predictability or imbalance
 complaints instead. The failure mode is rarely "randomized setup is bad" —
 it is "there wasn't enough variety in the setup pool," or "the variable
-pieces weren't curated correctly." Evidence is real but thin: of the five
-tagged games, only three (Heat, Spirit Island, Quacks) yielded reviewer
-claims that were genuinely about setup *variability* rather than setup
-*duration* or in-game card-draw randomness.
+pieces weren't curated correctly." Evidence is real but thin: of the tagged
+games checked so far, five (Heat, Spirit Island, Quacks, Great Western Trail,
+Frosthaven) yielded reviewer claims that were genuinely about setup
+*variability* rather than setup *duration* or in-game card-draw randomness —
+though Frosthaven's contribution shows variability and duration can be
+entangled rather than cleanly separate.
 
 ## Evidence by game
 
@@ -39,6 +41,14 @@ claims that were genuinely about setup *variability* rather than setup
   ingredient-book sets chosen at setup can leave the game "wildly
   unbalanced" if not curated together, confidence: medium (lowest of the
   two cited claims)
+- great-western-trail (src-002): Board Game Quest reports that randomizing
+  the neutral-building locations "creates new challenges" each game, while
+  sticking to the basic fixed locations makes "the overall patterns of play
+  and strategies feel repetitive," confidence: medium
+- frosthaven (src-001, src-005): the publisher lists one hour of setup time
+  and IGN describes a physically imposing, sort-heavy product — a case
+  where per-scenario variable setup contributes directly to the heaviest
+  setup-time cost in this corpus, confidence: high
 
 ## Where it works
 
@@ -48,6 +58,9 @@ claims that were genuinely about setup *variability* rather than setup
 - spirit-island (src-005): modular board and asymmetric spirit setup are
   credited with giving the game "a ton of variety, player choice, and
   replay value."
+- great-western-trail (src-002): randomizing neutral-building locations is
+  credited directly with creating "new challenges" rather than letting
+  patterns of play repeat game to game.
 
 ## Where it fails
 
@@ -60,6 +73,11 @@ claims that were genuinely about setup *variability* rather than setup
 - the-quacks-of-quedlinburg (src-006): if players don't curate which
   ingredient-book modules go together at setup, the resulting mix can be
   "wildly unbalanced."
+- frosthaven (src-001, src-005): variable per-scenario setup is part of why
+  the publisher lists a full hour of setup time, and reviewers separately
+  describe the physical sorting process as substantial — the clearest case
+  in this corpus of variable setup's replayability payoff coming with a
+  real time cost attached.
 
 ## Coverage gaps
 
@@ -70,4 +88,8 @@ rather than setup-condition variability itself, so neither yielded usable
 evidence here — this pattern's coverage would benefit from a game whose
 reviews discuss modular-board or randomized-market setup explicitly (tile
 layout, scenario draw, starting-resource randomization) rather than
-in-game draw variance.
+in-game draw variance. Great Western Trail and Frosthaven now supply that
+contrast directly: Great Western Trail's randomized locations are a clean
+"where it works" case with no reported cost, while Frosthaven's variable
+scenario setup is praised for variety but comes bundled with the heaviest
+setup-time complaint in the corpus.

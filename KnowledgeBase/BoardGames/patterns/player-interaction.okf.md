@@ -9,7 +9,7 @@ status: verified
 
 ## Summary
 
-Across the current evidence, "player interaction" friction clusters into two shapes: (1) euro-style games bolt on confrontation as a discrete subsystem (attack cards, denial effects) that reviewers read as tacked-on rather than integrated; (2) cooperative/simultaneous games get their interaction "for free" from shared mechanisms (aid tokens, enemy handoffs, free-order actions), but that same lack of turn-by-turn structure opens quarterbacking or cheating-adjacent private-information risk. The lesson: interaction works best when it is a structural byproduct of shared stakes (co-op handoffs, shared defeat conditions) rather than an add-on module, and simultaneous/private mechanisms need an explicit audit or commitment ritual to stay trustworthy.
+Across the current evidence, "player interaction" friction clusters into two shapes: (1) euro-style games bolt on confrontation as a discrete subsystem (attack cards, denial effects) that reviewers read as tacked-on rather than integrated; (2) cooperative/simultaneous games get their interaction "for free" from shared mechanisms (aid tokens, enemy handoffs, free-order actions), but that same lack of turn-by-turn structure opens quarterbacking or cheating-adjacent private-information risk. The lesson: interaction works best when it is a structural byproduct of shared stakes (co-op handoffs, shared defeat conditions) rather than an add-on module, and simultaneous/private mechanisms need an explicit audit or commitment ritual to stay trustworthy. Two competitive duels (7 Wonders Duel, The Lord of the Rings: Duel for Middle-earth) add a third shape: interaction built from shared card access or direct conflict reads as enjoyable tension for one side and forced pressure for the other, with the same mechanism cutting both ways depending on who is ahead.
 
 ## Evidence by game
 
@@ -18,6 +18,8 @@ Across the current evidence, "player interaction" friction clusters into two sha
 - mage-knight (src-011): Fan critique argues the competitive mode's interaction is denial-driven — other players taking dice/actions/spells/units or killing targets injects unwanted luck — and calls co-op "not cooperative enough," i.e. "multiplayer solitaire"; confidence: medium
 - slay-the-spire-the-board-game (src-008): Reviewer praises the rulebook's free-order rule (players may play cards/use potions/activate abilities in any order) as the mechanism enabling tactical co-op collaboration, but flags that this strength needs explicit teaching; confidence: medium
 - the-quacks-of-quedlinburg (src-005): Reviewer notes the simultaneous, largely private bag-drawing phase creates "many opportunities to cheat" in what is otherwise "largely solitaire" play; confidence: medium
+- 7-wonders-duel (src-002): Reviewer calls the staggered, partially-revealed card layout enjoyable but notes it can force an opponent into a narrow selection, turning shared information into pressure rather than just tension; confidence: medium
+- the-lord-of-the-rings-duel-for-middle-earth (src-002, src-003): The rules define direct Unit conflicts and three immediate win clocks; the independent review praises the resulting area control and Ring hunt but warns the game reads as more confrontational than a typical duel; confidence: medium
 
 ## Where it works
 
@@ -31,7 +33,9 @@ Across the current evidence, "player interaction" friction clusters into two sha
 - heroes-of-terrinoth (src-005): Fully open information invites one player to dictate the group's choices.
 - mage-knight (src-011): Competitive-mode interaction is experienced as denial and added variance from other players' actions rather than meaningful engagement; the co-op mode is described as "multiplayer solitaire."
 - the-quacks-of-quedlinburg (src-005): Private simultaneous resolution trades away auditability — the same design that avoids downtime also removes the ability to verify others aren't cheating.
+- 7-wonders-duel (src-002): A staggered card-access layout that is "enjoyable" when it creates tension can also force an opponent's hand, turning the same mechanism into a negative experience depending on the draw.
+- the-lord-of-the-rings-duel-for-middle-earth (src-002, src-003): Direct conflict is reported as a genuine reception risk — players feel pressured by the confrontational map/Ring-hunt interaction rather than merely engaged by it.
 
 ## Coverage gaps
 
-The contributing claims come from cooperative or largely-parallel euro designs where interaction is either absent-by-default or added as a discrete module; none of the cited games treat direct conflict, negotiation, or trading as a core loop. The corpus would benefit from a game whose central mechanic is negotiation, trading, or direct player-vs-player conflict to test whether integrated (rather than bolted-on) interaction produces different reviewer language.
+The contributing claims come from cooperative or largely-parallel euro designs where interaction is either absent-by-default or added as a discrete module, plus two competitive two-player duels (7 Wonders Duel, The Lord of the Rings: Duel for Middle-earth) where interaction is structural rather than bolted on. The corpus would benefit from a game whose central mechanic is negotiation or trading (still missing) to test whether integrated non-conflict interaction produces different reviewer language than the direct-conflict and cooperative cases already covered.

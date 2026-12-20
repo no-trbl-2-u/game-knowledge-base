@@ -29,6 +29,7 @@ kingdom-death-monster's contribution rests on a doc still marked `needs_followup
 - mage-knight (src-012): a BGG ratings comment wants more connective tissue, stating "narration as campaign or events are missing" from the otherwise-praised optimization puzzle, confidence: medium
 - oathsworn-into-the-deepwood (src-005): the campaign's world-state "changes and develops from player actions," but this persistence is flagged as a bookkeeping-burden risk rather than pure upside, confidence: medium
 - slay-the-spire-the-board-game (src-008): a reviewer unfamiliar with the source video game found moving forward after Act III "very unclear," having to lean on outside video-game knowledge to know what persists, resets, or unlocks, confidence: high
+- frosthaven (src-001, src-004, src-005): the publisher's own product page gives conflicting scenario-count statements (138 vs. 139 scenarios) for the campaign, and reviewers independently describe a several-hundred-hour, 100-plus-scenario commitment — persistent-state scale is large but its exact denominator is not even internally consistent on the publisher's page, confidence: medium
 
 ## Where it works
 
@@ -42,6 +43,7 @@ kingdom-death-monster's contribution rests on a doc still marked `needs_followup
 - slay-the-spire-the-board-game (src-008): post-Act-III progression (what persists, what resets, what unlocks) was "very unclear" without prior video-game familiarity — a ritualized reset procedure is the implied fix.
 - oathsworn-into-the-deepwood (src-005): persistent world-state across chapters is flagged as a likely bookkeeping burden even where reviewers admire the design intent.
 - mage-knight (src-012): players who want the strong solo/co-op puzzle to feel more like an adventure specifically miss campaign or event narration connecting sessions.
+- frosthaven (src-001): the current product page's own conflicting scenario counts (138 vs. 139) mean the campaign's scale cannot be stated precisely even from the publisher's own marketing, undermining the "tell me clearly what persists" ideal this pattern names as the fix.
 
 ## Coverage gaps
 

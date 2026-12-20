@@ -9,7 +9,7 @@ status: draft
 
 ## Summary
 
-Onboarding friction shows up in two distinct shapes across this corpus: rules-cliff games where the first session must teach a whole engine at once (Root's faction opacity, Mage Knight's "obtuse" rulebook, Slay the Spire's video-game-literate assumptions), and campaign games where the friction is staged deck/character construction meeting a punishing early loss (Arkham Horror LCG's weak starter decks, Aeon's End's no-shuffle sequencing, Too Many Bones' walkthrough dependency). The recurring fix reviewers point to is not simplification but sequencing: an official first-game path, a scripted teach round, or a gradual-unlock structure that defers full complexity past session one. Evidence is broad (13 games) but shallow per game — most claims are single-review inferences rather than dense player-comment consensus.
+Onboarding friction shows up in two distinct shapes across this corpus: rules-cliff games where the first session must teach a whole engine at once (Root's faction opacity, Mage Knight's "obtuse" rulebook, Slay the Spire's video-game-literate assumptions), and campaign games where the friction is staged deck/character construction meeting a punishing early loss (Arkham Horror LCG's weak starter decks, Aeon's End's no-shuffle sequencing, Too Many Bones' walkthrough dependency). The recurring fix reviewers point to is not simplification but sequencing: an official first-game path, a scripted teach round, or a gradual-unlock structure that defers full complexity past session one. A third shape shows up in heavier civilization/duel games (Through the Ages, The Lord of the Rings: Duel for Middle-earth): the friction is advertised scale (a 120+ minute length, multiple simultaneous win conditions and card-color exceptions) priming new players to expect more complexity than the first session actually requires. Evidence is broad (16 games) but shallow per game — most claims are single-review inferences rather than dense player-comment consensus.
 
 ## Evidence by game
 
@@ -26,11 +26,15 @@ Onboarding friction shows up in two distinct shapes across this corpus: rules-cl
 - slay-the-spire-the-board-game (src-008): reviewer found moving forward after Act III "very unclear," relying on video-game familiarity to fill the gap, confidence: high
 - spirit-island (src-006): review calls the game "a little fiddly, and lacking a little guidance here and there," confidence: high
 - too-many-bones (src-004, src-005): both reviews identify a substantial learning curve and point to a third-party walkthrough as the practical bridge into play, confidence: medium
+- great-western-trail (src-002): "there is a lot of content to learn, but it's not overwhelming and players can get to the enjoyment quickly," framing onboarding as front-loaded but short, confidence: medium
+- through-the-ages (src-001, src-003): a 120+ minute advertised length combines with reviewer awareness that readers expect the game to look "too complicated or would take too long," confidence: medium
+- the-lord-of-the-rings-duel-for-middle-earth (src-002): the rulebook defines three immediate win conditions (Quest, six-Race support, seven-region conquest) across pages 1 and 8, which this corpus treats as the shortest useful teaching frame, confidence: medium
 
 ## Where it works
 
 - arkham-horror-the-card-game (src-005): Board Game Quest characterizes the system as "a deckbuilding game with campaign elements and a progressive narrative" — the upgrade cadence introduces construction gradually rather than all at once.
 - gi-joe-deck-building-game (src-005): customer reviews praise that "the base game is easy to learn" while expansions layer in additional elements, letting complexity ramp after the first sessions.
+- great-western-trail (src-002): a large rules surface still lets players reach enjoyment quickly, suggesting the core loop teaches faster than its total content volume would imply.
 
 ## Where it fails
 
@@ -39,6 +43,8 @@ Onboarding friction shows up in two distinct shapes across this corpus: rules-cl
 - slay-the-spire-the-board-game (src-008): rulebook assumptions about video-game familiarity leave non-video-game players stranded at specific junctures (deck-shuffling exceptions, post-Act-III progression).
 - arkham-horror-the-card-game (src-006, via better-if.okf.md): "The player decks provided are poor, unfocused," making early losses feel punishing before the deck-construction engine that justifies the system opens up.
 - too-many-bones (src-004, src-005): the learning curve is steep enough that reviewers treat an external walkthrough as a near-required onboarding aid.
+- through-the-ages (src-001, src-003): a 120+ minute length advertised up front primes new players to expect excessive complexity before they've learned anything.
+- the-lord-of-the-rings-duel-for-middle-earth (src-002): three simultaneous victory conditions spread across the rulebook risk teaching every card color and Landmark exception before the win conditions that actually matter.
 
 ## Coverage gaps
 

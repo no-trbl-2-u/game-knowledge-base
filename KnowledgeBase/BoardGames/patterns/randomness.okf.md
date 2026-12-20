@@ -45,6 +45,10 @@ back to a legible decision.
 - the-quacks-of-quedlinburg (src-005): the reviewer flags bag-pull variance as a
   strong taste filter, warning that luck-averse players should try the game before
   buying it, confidence: high
+- eclipse-second-dawn-for-the-galaxy (src-002): combat dice variance can see a
+  multi-round fleet investment "whiff a few crucial dice rolls" and get
+  "absolutely demolished," with no catch-up mechanic offered to recover the
+  loss, confidence: medium
 
 ## Where it works
 
@@ -75,6 +79,10 @@ back to a legible decision.
 - the-quacks-of-quedlinburg (src-005): the reviewer's blunt warning — don't buy
   sight-unseen "if you don't like luck" — shows bag-pull variance as a hard filter
   on the audience, not just a texture note.
+- eclipse-second-dawn-for-the-galaxy (src-002): unmitigated combat dice variance
+  plus the explicit absence of a catch-up mechanic compounds a bad roll into an
+  effectively unrecoverable multi-round setback — the clearest "no lever over
+  the randomness" case in this corpus.
 
 ## Coverage gaps
 

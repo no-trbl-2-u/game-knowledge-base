@@ -31,3 +31,21 @@ Format:
   games accumulate mechanic-specific reception evidence. kingdom-death-monster
   and too-many-bones are still needs_followup on their reception docs;
   every pattern doc citing either is status: draft, not verified.
+- 2026-12-20: 7-wonders-duel, eclipse-second-dawn-for-the-galaxy,
+  great-western-trail, through-the-ages, frosthaven,
+  the-lord-of-the-rings-duel-for-middle-earth; 4 pattern doc(s) created
+  (card-play-conflict-resolution, race, area-majority-influence,
+  engine-building — each thin, 1-2 contributing games), 14 updated
+  (component-clarity, strategic-depth, player-interaction, expansion-bloat,
+  randomness, balance-faction-asymmetry, setup-teardown, onboarding,
+  downtime, campaign-progression, accessibility, dice-rolling,
+  variable-setup, campaign-game), 3 wishlist append(s). strategic-depth's
+  confidence dropped from medium to low this pass, a weakest-link artifact
+  of one new low-confidence 7-wonders-duel citation, not a broad evidence
+  downgrade. Note for a future audit/librarian pass: this RUNLOG shows a
+  roughly five-month gap between the 2026-07-19 pass and this one with no
+  intervening no-op lines, even though the corpus grew well beyond the 18
+  games the first pass surveyed — per this file's own rule, a missing line
+  means the job never engaged during that window. This pass covered only
+  the 8-day window per the standard procedure and did not attempt to
+  retroactively synthesize everything added in the gap.

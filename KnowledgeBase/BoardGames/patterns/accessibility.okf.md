@@ -20,11 +20,13 @@ Across this sample, "accessibility" friction is rarely about a single missing fe
 - spirit-island (src-007): A cooperative-games review warns of "Heavy 'brain-burner' gameplay that may overwhelm some players," a cognitive-load accessibility barrier distinct from rules complexity alone, confidence: high
 - the-quacks-of-quedlinburg (src-004): A family-oriented review suggests new/younger players benefit from "an adult buddy the first play through," an entry-barrier accessibility observation, confidence: medium
 - too-many-bones (src-004): A review distinguishes the game's fit for "seasoned gamers" from its barrier to casual players unfamiliar with tactical dice systems, confidence: medium (note: source doc status is needs_followup)
+- the-lord-of-the-rings-duel-for-middle-earth (src-002): The rulebook pairs a distinct symbol with every card color (Grey, Yellow, Blue, Green, Red, Purple), a stated colorblind-accessibility baseline rather than an inferred one, confidence: high
 
 ## Where it works
 
 - ark-nova (src-004): The official FAQ formalizes an accessibility accommodation rather than leaving it to house rules — "If your group dislikes interactive abilities... use the alternate solo-game effects" — turning a social-friction point (forced player-vs-player poison/pilfering effects) into an opt-out mode.
 - the-quacks-of-quedlinburg (src-004): Reviewers praise the game's icon-based reminders as lowering rules-recall burden for family/casual play ("icons that help remind players"), alongside its terrific-family-game framing.
+- the-lord-of-the-rings-duel-for-middle-earth (src-002): explicit colorblind symbols paired with every card color is this corpus's first rules-stated (not reviewer-inferred) accommodation for visual/color-vision accessibility.
 
 ## Where it fails
 
@@ -37,4 +39,4 @@ Across this sample, "accessibility" friction is rarely about a single missing fe
 
 ## Coverage gaps
 
-legendary-encounters-an-alien-deck-building-game carries the accessibility label in its frontmatter but neither reception doc pins a specific accessibility claim to a cited source — its friction notes (text-heavy cards, IP-specific knowledge) appear only as unsourced summary bullets, so it was excluded here. Two of the seven cited games (kingdom-death-monster, too-many-bones) still carry status: needs_followup on their reception docs, so this pattern's confidence should rise once those are re-verified. None of the sampled games discuss accessibility for players with visual/motor impairments (colorblind-safe iconography, physical dexterity for token/dice handling) — the corpus would benefit from a game whose reviews explicitly address those dimensions rather than only text-density, table-footprint, and cognitive-load framings.
+legendary-encounters-an-alien-deck-building-game carries the accessibility label in its frontmatter but neither reception doc pins a specific accessibility claim to a cited source — its friction notes (text-heavy cards, IP-specific knowledge) appear only as unsourced summary bullets, so it was excluded here. Two of the seven cited games (kingdom-death-monster, too-many-bones) still carry status: needs_followup on their reception docs, so this pattern's confidence should rise once those are re-verified. The Lord of the Rings: Duel for Middle-earth is the first game in this corpus to supply a rules-stated colorblind accommodation, partially filling the visual-accessibility gap previously noted here; physical/motor-dexterity accessibility (token/dice handling) remains unaddressed by any sampled game.

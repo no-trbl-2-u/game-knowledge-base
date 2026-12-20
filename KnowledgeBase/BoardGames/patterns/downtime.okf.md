@@ -27,6 +27,7 @@ suggest.
 - mage-knight (src-009): There Will Be Games notes "every round has the potential to take a while, since every move invites analysis," but adds that the solo version largely escapes this "without a lot of the downtime" other players create, confidence: high
 - slay-the-spire-the-board-game (src-008, src-003): coopgestalt praises the rulebook's free-order play (cards/potions/abilities in any order) as reducing waiting, while the BGG rulebook-file source notes v2.30 removed the optional sequential-turn variant, reinforcing free order as the intended design, confidence: medium
 - spirit-island (src-008): Punchboard calls Spirit Island "fantastic for solo players and small groups" but flags that "higher player counts can slow the game down due to extensive discussion and coordination," confidence: high
+- great-western-trail (src-002): the review calls downtime "minor" but notes the sheer amount to consider during other players' turns means players "never have a moment to be distracted" — decision load fills the gap rather than leaving it empty, confidence: medium
 
 ## Where it works
 
@@ -48,4 +49,8 @@ explicitly flags this: sources don't establish measured downtime, so it
 should not be treated as confirmed). The corpus would benefit from a
 high-player-count, AP-heavy Eurogame or wargame review with an explicit
 downtime complaint to round out the "turn length at scale" side of this
-pattern beyond the currently cited cases.
+pattern beyond the currently cited cases. Great Western Trail's contribution
+is deliberately left out of both "Where it works" and "Where it fails": the
+review frames its high decision load during other players' turns as neither
+a clean win nor a clean complaint — technically minor downtime that is
+nonetheless attention-filling rather than restful.
